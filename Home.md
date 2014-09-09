@@ -1,0 +1,2 @@
+- [公式ページ](http://emacs-jp.github.io/reading-init.el/)
+- [リクエスト](wiki/Request) - 読みたいinit.elのリクエストはこちらから
