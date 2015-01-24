@@ -21,4 +21,4 @@ hico-horiuchi        | 418                    | hico-horiuchi        |          
 
 ## 参考
 
-- [init.elの行数カウント スクリプト-&gt;https://gist.github.com/pogin503/0a45bfb936deaee7d477](https://gist.github.com/pogin503/84bef49e16a831c08b33)
+- [init.elの行数カウント スクリプト](https://gist.github.com/pogin503/84bef49e16a831c08b33)
