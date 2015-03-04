@@ -17,6 +17,8 @@
 誰のinit.el?         | 登録時点の行数(参考値) | リクエスト者         | 備考                                               | URL
 -------------------- | ---------------------- | -------------------- | -------------------------------------------------- | --------------------------------------------------
 hico-horiuchi        | 418                    | hico-horiuchi        |                                                    | [リンク](https://github.com/hico-horiuchi/dotemacs)
+kosh04               | 693                    | kosh                 |                                                    | [リンク](https://github.com/kosh04/emacs-lisp)
+edvorg               | 1237                   | kosh                 | [req-package作者](https://github.com/edvorg/req-package) | [リンク](https://github.com/edvorg/emacs-configs)
 ...                  | ...                    | ...                  | ...                                                | ...
 
 ## 参考
