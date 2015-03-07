@@ -18,7 +18,9 @@
 -------------------- | ---------------------- | -------------------- | -------------------------------------------------- | --------------------------------------------------
 hico-horiuchi        | 418                    | hico-horiuchi        |                                                    | [リンク](https://github.com/hico-horiuchi/dotemacs)
 kosh04               | 693                    | kosh                 |                                                    | [リンク](https://github.com/kosh04/emacs-lisp)
-edvorg               | 1237                   | kosh                 | [req-package作者](https://github.com/edvorg/req-package) | [リンク](https://github.com/edvorg/emacs-configs)
+edvorg               | 1237                   | kosh                 | [req-package](https://github.com/edvorg/req-package)作者 | [リンク](https://github.com/edvorg/emacs-configs)
+| purcell | 3069 | kosh | [MELPA](http://melpa.org/)メンテナ | [リンク](https://github.com/purcell/emacs.d)
+| seekto | 367(init.el) | kosh | [elfeed](https://github.com/skeeto/elfeed),[skewer-mode](https://github.com/skeeto/skewer-mode)作者 | [リンク](https://github.com/skeeto/.emacs.d)
 ...                  | ...                    | ...                  | ...                                                | ...
 
 ## 参考
