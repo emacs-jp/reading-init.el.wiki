@@ -21,6 +21,7 @@ kosh04               | 693                    | kosh                 |          
 edvorg               | 1237                   | kosh                 | [req-package](https://github.com/edvorg/req-package)作者 | [リンク](https://github.com/edvorg/emacs-configs)
 | purcell | 3069 | kosh | [MELPA](http://melpa.org/)メンテナ | [リンク](https://github.com/purcell/emacs.d)
 | seekto | 367(init.el) | kosh | [elfeed](https://github.com/skeeto/elfeed),[skewer-mode](https://github.com/skeeto/skewer-mode)作者 | [リンク](https://github.com/skeeto/.emacs.d)
+| luismbo | 2012 | kosh | [SLIME](https://github.com/slime/slime)開発者の一人 | [リンク](https://github.com/luismbo/dot-emacs)
 ...                  | ...                    | ...                  | ...                                                | ...
 
 ## 参考
