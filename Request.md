@@ -14,11 +14,14 @@
 
 ## リスト
 
-誰のinit.el?         | 登録時点の行数(参考値) | リクエスト者         | 備考                                               | URL
--------------------- | ---------------------- | -------------------- | -------------------------------------------------- | --------------------------------------------------
-hico-horiuchi        | 418                    | hico-horiuchi        |                                                    | [リンク](https://github.com/hico-horiuchi/dotemacs)
-| seekto | 367(init.el) | kosh | [elfeed](https://github.com/skeeto/elfeed),[skewer-mode](https://github.com/skeeto/skewer-mode)作者 | [リンク](https://github.com/skeeto/.emacs.d)
-...                  | ...                    | ...                  | ...                                                | ...
+| 誰のinit.el?  | 登録時点の行数(参考値) | リクエスト者  | 備考                                                                                                | URL                                                 |
+|---------------|------------------------|---------------|-----------------------------------------------------------------------------------------------------|-----------------------------------------------------|
+| hico-horiuchi | 418                    | hico-horiuchi |                                                                                                     | [リンク](https://github.com/hico-horiuchi/dotemacs) |
+| seekto        | 367(init.el)           | kosh          | [elfeed](https://github.com/skeeto/elfeed),[skewer-mode](https://github.com/skeeto/skewer-mode)作者 | [リンク](https://github.com/skeeto/.emacs.d)        |
+| takaishi      |                        | hico-horiuchi |                                                                                                     | [リンク](https://github.com/takaishi/.emacs.d)      |
+| sanryuu       |                        | hico-horiuchi |                                                                                                     | [リンク](https://github.com/sanryuu/emacs.d)        |
+| ainame        |                        | hico-horiuchi |                                                                                                     | [リンク](https://github.com/ainame/emacs-d)         |
+| ...           | ...                    | ...           | ...                                                                                                 | ...                                                 |
 
 ## 参考
 
