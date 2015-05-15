@@ -28,7 +28,7 @@
 | uwabami       |                        | kosh04        |                                                                                                     | [リンク](https://github.com/uwabami/dot.emacs.d) |
 | murasesyuka   |                        | kosh04        |                                                                                                     | [リンク](https://github.com/murasesyuka/dotemacs) |
 | zk-phi        |                        | kosh04        |                                                                                                     | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs) |
-| niku          |                        | kosh04        |                                                                                                     | [リンク](https://github.com/niku/.emacs.d) |
+| niku          |                        | kosh04        |                                                                                                     | [リンク](https://github.com/niku/uti/tree/master/.emacs.d) |
 | masutaka      |                        | kosh04        |                                                                                                     | [リンク](https://gist.github.com/masutaka/8177244) |
 | sugyan        |                        | kosh04        |                                                                                                     | [リンク](https://github.com/sugyan/dotfiles) |
 | DQNEO         |                        | kosh04        |                                                                                                     | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
