@@ -30,9 +30,11 @@
 | sugyan        |                        | kosh04        |      | [リンク](https://github.com/sugyan/dotfiles)                     |
 | DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | kai2nenobu    |                        | kosh04        |      | [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
+| typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
 
+- [アーカイブ](http://emacs-jp.github.io/reading-init.el/archives.html)
 - [.emacs 晒してる方 #15](https://github.com/emacs-jp/emacs-jp.github.com/issues/15)
 - [init.elの行数カウント スクリプト](https://gist.github.com/pogin503/84bef49e16a831c08b33)
