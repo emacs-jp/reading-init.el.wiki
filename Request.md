@@ -16,12 +16,12 @@
 
 | 誰のinit.el?  | 登録時点の行数(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
-| hico-horiuchi | 418                    | hico-horiuchi |      | [リンク](https://github.com/hico-horiuchi/dotemacs)              |
-| syohex        |                        | kosh04        |      | [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
+| hico-horiuchi | 418                    | hico-horiuchi |      |終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
+| syohex        |                        | kosh04        |      |40回予定 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
 | tarao         |                        | kosh04        |      | [リンク](https://github.com/tarao/dotfiles/tree/master/.emacs.d) |
 | shishi        |                        | kosh04        |      | [リンク](https://github.com/shishi/.emacs.d)                     |
 | sakito        |                        | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
-| ogatomo       |                        | kosh04        |      | [リンク](https://github.com/ogatomo/emacs)                       |
+| ogatomo       |                        | kosh04        |      |終了 [リンク](https://github.com/ogatomo/emacs)                       |
 | uwabami       |                        | kosh04        |      | [リンク](https://github.com/uwabami/dot.emacs.d)                 |
 | murasesyuka   |                        | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
 | zk-phi        |                        | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
