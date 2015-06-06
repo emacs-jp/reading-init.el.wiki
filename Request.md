@@ -22,7 +22,7 @@
 | shishi        |                        | kosh04        |      | [リンク](https://github.com/shishi/.emacs.d)                     |
 | sakito        |                        | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
 | ogatomo       |                        | kosh04        |      |終了 [リンク](https://github.com/ogatomo/emacs)                       |
-| uwabami       |                        | kosh04        |      | [リンク](https://github.com/uwabami/dot.emacs.d)                 |
+| uwabami       |                        | kosh04        |      |終了 [リンク](https://github.com/uwabami/dot.emacs.d)                 |
 | murasesyuka   |                        | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
 | zk-phi        |                        | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
 | niku          |                        | kosh04        |      | [リンク](https://github.com/niku/uti/tree/master/.emacs.d)       |
