@@ -31,6 +31,7 @@
 | DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | kai2nenobu    |                        | kosh04        |      | [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config) |
+| zonuexe       |                        | pogin503      |      | [リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
