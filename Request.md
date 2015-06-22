@@ -14,7 +14,7 @@
 
 ## リスト
 
-| 誰のinit.el?  | 登録時点の行数(参考値) | リクエスト者  | 備考 | URL                                                              |
+| 誰のinit.el?  | 登録時点の行数<br>(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
 | hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
 | syohex        |                        | kosh04        |      | 40回予定 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
@@ -27,7 +27,7 @@
 | zk-phi        |                        | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
 | niku          |                        | kosh04        |      | [リンク](https://github.com/niku/uti/tree/master/.emacs.d)       |
 | masutaka      |                        | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
-| sugyan        |                        | kosh04        |      | [リンク](https://github.com/sugyan/dotfiles)                     |
+| sugyan        |                        | kosh04        |      | 39回終了 [リンク](https://github.com/sugyan/dotfiles)                     |
 | DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | kai2nenobu    |                        | kosh04        |      | 36回終了 [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
