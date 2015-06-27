@@ -32,7 +32,8 @@
 | kai2nenobu    |                        | kosh04        |      | 36回終了 [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
 | zonuexe       |                        | pogin503      |      | [リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
-| ejmr          | 1731                   | kosh04        | php-modeメンテナ| [リンク](https://github.com/ejmr/DotEmacs)     |
+| ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)     |
+| larstvei      |                        | pogin503      |                | [リンク](https://github.com/larstvei/dot-emacs) |  
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
