@@ -17,7 +17,7 @@
 | 誰のinit.el?  | 登録時点の行数<br>(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
 | hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
-| syohex        |                        | kosh04        |      | 40回予定 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
+| syohex        |                        | kosh04        |      | 40回,41回終了 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
 | tarao         |                        | kosh04        |      | 38回終了 [リンク](https://github.com/tarao/dotfiles/tree/master/.emacs.d) |
 | shishi        |                        | kosh04        |      | [リンク](https://github.com/shishi/.emacs.d)                     |
 | sakito        |                        | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
