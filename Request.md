@@ -16,24 +16,24 @@
 
 | 誰のinit.el?  | 登録時点の行数<br>(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
-| hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
-| syohex        |                        | kosh04        |      | 40回,41回終了 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
-| tarao         |                        | kosh04        |      | 38回終了 [リンク](https://github.com/tarao/dotfiles/tree/master/.emacs.d) |
 | shishi        |                        | kosh04        |      | [リンク](https://github.com/shishi/.emacs.d)                     |
 | sakito        |                        | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
-| ogatomo       |                        | kosh04        |      | 35回終了 [リンク](https://github.com/ogatomo/emacs)                       |
-| uwabami       |                        | kosh04        |      | 37回終了 [リンク](https://github.com/uwabami/dot.emacs.d)                 |
 | murasesyuka   |                        | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
 | zk-phi        |                        | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
 | niku          |                        | kosh04        |      | [リンク](https://github.com/niku/uti/tree/master/.emacs.d)       |
 | masutaka      |                        | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
-| sugyan        |                        | kosh04        |      | 39回終了 [リンク](https://github.com/sugyan/dotfiles)                     |
 | DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
-| kai2nenobu    |                        | kosh04        |      | 36回終了 [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
 | zonuexe       |                        | pogin503      |      | [リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)     |
 | larstvei      |                        | pogin503      |                | [リンク](https://github.com/larstvei/dot-emacs) |  
+| hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
+| ogatomo       |                        | kosh04        |      | 35回終了 [リンク](https://github.com/ogatomo/emacs)                       |
+| kai2nenobu    |                        | kosh04        |      | 36回終了 [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
+| uwabami       |                        | kosh04        |      | 37回終了 [リンク](https://github.com/uwabami/dot.emacs.d)                 |
+| tarao         |                        | kosh04        |      | 38回終了 [リンク](https://github.com/tarao/dotfiles/tree/master/.emacs.d) |
+| sugyan        |                        | kosh04        |      | 39回終了 [リンク](https://github.com/sugyan/dotfiles)                     |
+| syohex        |                        | kosh04        |      | 40回,41回終了 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
