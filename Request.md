@@ -24,7 +24,6 @@
 | masutaka      |                        | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
 | DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
-| zonuexe       |                        | pogin503      |      | [リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)     |
 | larstvei      |                        | pogin503      |                | [リンク](https://github.com/larstvei/dot-emacs) |  
 | hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
@@ -34,6 +33,7 @@
 | tarao         |                        | kosh04        |      | 38回終了 [リンク](https://github.com/tarao/dotfiles/tree/master/.emacs.d) |
 | sugyan        |                        | kosh04        |      | 39回終了 [リンク](https://github.com/sugyan/dotfiles)                     |
 | syohex        |                        | kosh04        |      | 40回,41回終了 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
+| zonuexe       |                        | pogin503      |      | 42回終了 [リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
