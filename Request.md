@@ -26,6 +26,9 @@
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)     |
 | larstvei      |                        | pogin503      |                | [リンク](https://github.com/larstvei/dot-emacs) |  
+| ncaq          |                        | pogin503      |                | [リンク](https://github.com/ncaq/.emacs.d)                            |
+| dholm         |                        | pogin503      |                | [リンク](https://github.com/dholm/dotemacs)                            |
+| baron         |                        | pogin503      |      | [リンク](https://github.com/baron/emacs)         |                     | 
 | hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
 | ogatomo       |                        | kosh04        |      | 35回終了 [リンク](https://github.com/ogatomo/emacs)                       |
 | kai2nenobu    |                        | kosh04        |      | 36回終了 [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
