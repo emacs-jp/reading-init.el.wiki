@@ -29,14 +29,14 @@
 | ncaq          |                        | pogin503      |                | [リンク](https://github.com/ncaq/.emacs.d)                            |
 | dholm         |                        | pogin503      |                | [リンク](https://github.com/dholm/dotemacs)                            |
 | baron         |                        | pogin503      |      | [リンク](https://github.com/baron/emacs)         |                     | 
-| hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了 [リンク](https://github.com/hico-horiuchi/dotemacs)              |
-| ogatomo       |                        | kosh04        |      | 35回終了 [リンク](https://github.com/ogatomo/emacs)                       |
-| kai2nenobu    |                        | kosh04        |      | 36回終了 [リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
-| uwabami       |                        | kosh04        |      | 37回終了 [リンク](https://github.com/uwabami/dot.emacs.d)                 |
-| tarao         |                        | kosh04        |      | 38回終了 [リンク](https://github.com/tarao/dotfiles/tree/master/.emacs.d) |
-| sugyan        |                        | kosh04        |      | 39回終了 [リンク](https://github.com/sugyan/dotfiles)                     |
-| syohex        |                        | kosh04        |      | 40回,41回終了 [リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
-| zonuexe       |                        | pogin503      |      | 42回終了 [リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
+| hico-horiuchi | 418                    | hico-horiuchi |      | 01回終了<br>[リンク](https://github.com/hico-horiuchi/dotemacs)              |
+| ogatomo       |                        | kosh04        |      | 35回終了<br>[リンク](https://github.com/ogatomo/emacs)                       |
+| kai2nenobu    |                        | kosh04        |      | 36回終了<br>[リンク](https://bitbucket.org/kai2nenobu/.emacs.d)              |
+| uwabami       |                        | kosh04        |      | 37回終了<br>[リンク](https://github.com/uwabami/dot.emacs.d)                 |
+| tarao         |                        | kosh04        |      | 38回終了<br>[リンク](https://github.com/tarao/dotfiles/tree/master/.emacs.d) |
+| sugyan        |                        | kosh04        |      | 39回終了<br>[リンク](https://github.com/sugyan/dotfiles)                     |
+| syohex        |                        | kosh04        |      | 40回,41回終了<br>[リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
+| zonuexe       |                        | pogin503      |      | 42回終了<br>[リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
