@@ -37,6 +37,7 @@
 | sugyan        |                        | kosh04        |      | 39回終了<br>[リンク](https://github.com/sugyan/dotfiles)                     |
 | syohex        |                        | kosh04        |      | 40回,41回終了<br>[リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
 | zonuexe       |                        | pogin503      |      | 42回終了<br>[リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
+| simenheg      | 520                    | kosh04        |      | [リンク](https://github.com/simenheg/.emacs.d) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
