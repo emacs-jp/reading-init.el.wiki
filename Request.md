@@ -25,7 +25,6 @@
 | DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)     |
-| larstvei      |                        | pogin503      |                | [リンク](https://github.com/larstvei/dot-emacs) |  
 | ncaq          |                        | pogin503      |                | [リンク](https://github.com/ncaq/.emacs.d)                            |
 | dholm         |                        | pogin503      |                | [リンク](https://github.com/dholm/dotemacs)                            |
 | baron         |                        | pogin503      |      | [リンク](https://github.com/baron/emacs)         |                     | 
@@ -37,6 +36,7 @@
 | sugyan        |                        | kosh04        |      | 39回終了<br>[リンク](https://github.com/sugyan/dotfiles)                     |
 | syohex        |                        | kosh04        |      | 40回,41回終了<br>[リンク](https://github.com/syohex/dot_files/tree/master/emacs/) |
 | zonuexe       |                        | pogin503      |      | 42回終了<br>[リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
+| larstvei      |                        | pogin503      |      | 43回終了<br>[リンク](https://github.com/larstvei/dot-emacs) |  
 | simenheg      | 520                    | kosh04        |      | [リンク](https://github.com/simenheg/.emacs.d) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
