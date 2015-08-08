@@ -38,7 +38,8 @@
 | zonuexe       |                        | pogin503      |      | 42回終了<br>[リンク](https://github.com/zonuexe/dotfiles/tree/master/.emacs.d)|
 | larstvei      |                        | pogin503      |      | 43回終了<br>[リンク](https://github.com/larstvei/dot-emacs) |  
 | simenheg      | 520                    | kosh04        |      | [リンク](https://github.com/simenheg/.emacs.d) |
-| KeenS         | 718                   | kosh04        |      | [リンク](https://github.com/KeenS/dot.emacs.d) |
+| KeenS         | 718                    | kosh04        |      | [リンク](https://github.com/KeenS/dot.emacs.d) |
+| kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs)                                                              |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
