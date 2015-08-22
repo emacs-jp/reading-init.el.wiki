@@ -38,8 +38,9 @@
 | larstvei      |                        | pogin503      |      | 43回終了<br>[リンク](https://github.com/larstvei/dot-emacs) |  
 | ncaq          |                        | pogin503      |      | 44回終了<br>[リンク](https://github.com/ncaq/.emacs.d)                            |
 | simenheg      | 520                    | kosh04        |      | [リンク](https://github.com/simenheg/.emacs.d) |
-| KeenS         | 718                    | kosh04        |      | [リンク](https://github.com/KeenS/dot.emacs.d) |
+| KeenS         | 718                    | kosh04        |      | 47回終了<br>[リンク](https://github.com/KeenS/dot.emacs.d) |
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs)                                                              |
+| hitode909     | 3236                   | kosh04        |      | [リンク](https://github.com/hitode909/emacs-config) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
