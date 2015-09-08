@@ -30,7 +30,7 @@
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)              |
 | simenheg      | 520                    | kosh04        |      | [リンク](https://github.com/simenheg/.emacs.d) |
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs)                                                              |
-| hitode909     | 3236                   | kosh04        |      | [リンク](https://github.com/hitode909/emacs-config) |
+| hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
 | jwiegley      | 7111 (init.el:3835)    | kosh04        | [use-package](https://github.com/jwiegley/use-package)作者 | [リンク](https://github.com/jwiegley/dot-emacs) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
