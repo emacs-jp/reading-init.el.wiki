@@ -16,7 +16,7 @@
 
 | 誰のinit.el?  | 登録時点の行数<br>(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
-| shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                     |
+| shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
 | sakito        |                        | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
 | murasesyuka   |                        | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
 | zk-phi        |                        | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
@@ -24,14 +24,24 @@
 | masutaka      |                        | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
 | DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
-| ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)     |
-| dholm         |                        | pogin503      |                | [リンク](https://github.com/dholm/dotemacs)                            |
-| baron         |                        | pogin503      |      | [リンク](https://github.com/baron/emacs)         |                     | 
-| hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)              |
-| simenheg      | 520                    | kosh04        |      | [リンク](https://github.com/simenheg/.emacs.d) |
-| kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs)                                                              |
+| ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
+| dholm         |                        | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
+| baron         |                        | pogin503      |      | [リンク](https://github.com/baron/emacs)                         |
+| hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
+| simenheg      | 520                    | kosh04        | 第50回終了 | [リンク](https://github.com/simenheg/.emacs.d)              |
+| kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs) |
 | hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
 | jwiegley      | 7111 (init.el:3835)    | kosh04        | [use-package](https://github.com/jwiegley/use-package)作者 | [リンク](https://github.com/jwiegley/dot-emacs) |
+| Wilfred       | 3758 (init.org+user-lisp/) | kosh04    | ag.el作者 | [リンク](https://github.com/Wilfred/.emacs.d) |
+| fukamachi     | 548                    | kosh04        |      | [リンク](https://github.com/fukamachi/.emacs.d) |
+| cjohansen     | 5888                   | kosh04        |      | [リンク](https://github.com/cjohansen/.emacs.d) |
+| technomancy   | 3818                   | kosh04        | package.elコントリビュータ | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
+| travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
+| alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
+| stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
+| tomjakubowski | 1234                   | kosh04        |      | [リンク](https://github.com/tomjakubowski/.emacs.d) |
+| noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
+| rejeep        | 894                    | kosh04        | [cask](https://github.com/cask/cask)作者 | [リンク](https://github.com/rejeep/emacs) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
