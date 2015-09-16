@@ -17,16 +17,16 @@
 | 誰のinit.el?  | 登録時点の行数<br>(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
 | shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
-| sakito        |                        | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
-| murasesyuka   |                        | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
-| zk-phi        |                        | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
-| niku          |                        | kosh04        |      | [リンク](https://github.com/niku/uti/tree/master/.emacs.d)       |
-| masutaka      |                        | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
-| DQNEO         |                        | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
-| typester      |                        | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
+| sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
+| murasesyuka   | 842                    | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
+| zk-phi        | 6003                   | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
+| niku          | 589                    | kosh04        |      | [リンク](https://github.com/niku/uti/tree/master/.emacs.d)       |
+| masutaka      | 1675                   | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
+| DQNEO         | 803                    | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
+| typester      | 1444                   | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
-| dholm         |                        | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
-| baron         |                        | pogin503      |      | [リンク](https://github.com/baron/emacs)                         |
+| dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
+| baron         | 3758 (init.el+inits/)  | pogin503      |      | [リンク](https://github.com/baron/emacs)                         |
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
 | simenheg      | 520                    | kosh04        | 第50回終了 | [リンク](https://github.com/simenheg/.emacs.d)              |
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs) |
