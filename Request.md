@@ -41,7 +41,7 @@
 | stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
 | tomjakubowski | 1234                   | kosh04        |      | [リンク](https://github.com/tomjakubowski/.emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
-| rejeep        | 894                    | kosh04        | [cask](https://github.com/cask/cask)作者 | [リンク](https://github.com/rejeep/emacs) |
+| rejeep        | 894                    | kosh04        | 第51回終了、[cask](https://github.com/cask/cask)作者 | [リンク](https://github.com/rejeep/emacs) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
