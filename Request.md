@@ -23,7 +23,7 @@
 | niku          | 589                    | kosh04        |      | [リンク](https://github.com/niku/uti/tree/master/.emacs.d)       |
 | masutaka      | 1675                   | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
 | DQNEO         | 803                    | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
-| typester      | 1444                   | kosh04        |      | [リンク](https://github.com/typester/emacs-config)               |
+| typester      | 1444                   | kosh04        | 第52回終了 | [リンク](https://github.com/typester/emacs-config)               |
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
 | dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
 | baron         | 3758 (init.el+inits/)  | pogin503      |      | [リンク](https://github.com/baron/emacs)                         |
@@ -35,13 +35,25 @@
 | Wilfred       | 3758 (init.org+user-lisp/) | kosh04    | ag.el作者 | [リンク](https://github.com/Wilfred/.emacs.d) |
 | fukamachi     | 548                    | kosh04        |      | [リンク](https://github.com/fukamachi/.emacs.d) |
 | cjohansen     | 5888                   | kosh04        |      | [リンク](https://github.com/cjohansen/.emacs.d) |
-| technomancy   | 3818                   | kosh04        | package.elコントリビュータ | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
+| technomancy   | 3818                   | kosh04        |      | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
 | travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
 | alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
 | stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
 | tomjakubowski | 1234                   | kosh04        |      | [リンク](https://github.com/tomjakubowski/.emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
 | rejeep        | 894                    | kosh04        | 第51回終了、[cask](https://github.com/cask/cask)作者 | [リンク](https://github.com/rejeep/emacs) |
+| travail       | 435                    | kosh04        |      | [リンク](https://github.com/travail/dotfiles) |
+| bodil         | 2700                   | kosh04        |      | [リンク](https://github.com/bodil/emacs.d) |
+| yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
+| k-ori         | 125                    | kosh04        |      | [リンク](https://github.com/k-ori/dotfiles)      |
+| expez         | 5024                   | kosh04        | [Evil smartparens](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
+| sviridov      | 1126                   | kosh04        | [undercover.el](https://github.com/sviridov/undercover.el)作者  | [リンク](https://github.com/sviridov/.emacs.d)   |
+| zk            | 599                    | kosh04        | [clojuredocs](https://github.com/zk/clojuredocs)作者 | [リンク](https://github.com/zk/dotfiles) |
+| lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
+| tonini        | 1678                   | kosh04        | [alchemist.el](https://github.com/tonini/alchemist.el)作者 | [リンク](https://github.com/tonini/emacs.d) |
+| hober         | 3350                   | kosh04        | [色々](http://edward.oconnor.cx/elisp/)  | [リンク](http://edward.oconnor.cx/config/.emacs) |
+| russel        | 3226                   | kosh04        | [cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
+| jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
