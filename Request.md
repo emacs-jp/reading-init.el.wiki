@@ -26,13 +26,13 @@
 | typester      | 1444                   | kosh04        | 第52回終了 | [リンク](https://github.com/typester/emacs-config)               |
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
 | dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
-| baron         | 3758 (init.el+inits/)  | pogin503      | 第53回終了| [リンク](https://github.com/baron/emacs)                         |
+| baron         | 3758 <br>(init.el+inits/)  | pogin503      | 第53回終了| [リンク](https://github.com/baron/emacs)                         |
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
 | simenheg      | 520                    | kosh04        | 第50回終了 | [リンク](https://github.com/simenheg/.emacs.d)              |
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs) |
 | hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
 | jwiegley      | 7111 (init.el:3835)    | kosh04        | [use-package](https://github.com/jwiegley/use-package)作者 | [リンク](https://github.com/jwiegley/dot-emacs) |
-| Wilfred       | 3758 (init.org+user-lisp/) | kosh04    | ag.el作者 | [リンク](https://github.com/Wilfred/.emacs.d) |
+| Wilfred       | 3758 <br>(init.org+user-lisp/) | kosh04    | ag.el作者 | [リンク](https://github.com/Wilfred/.emacs.d) |
 | fukamachi     | 548                    | kosh04        |      | [リンク](https://github.com/fukamachi/.emacs.d) |
 | cjohansen     | 5888                   | kosh04        |      | [リンク](https://github.com/cjohansen/.emacs.d) |
 | technomancy   | 3818                   | kosh04        |      | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
