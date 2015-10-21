@@ -68,6 +68,7 @@
 | ffevotte      | 3401                   | kosh04        | [clang-tags](https://github.com/ffevotte/clang-tags)作者 | [リンク](https://github.com/ffevotte/emacs.d) |
 | l3msh0        | 807                    | kosh04        |      | [リンク](https://github.com/l3msh0/dot_emacs) |
 | mikio         | 3317                   | kosh04        |      | [リンク](https://github.com/mikio/.emacs.d) |
+| kissge        | 556                    | kosh04        | [ブログ記事](http://yo.eki.do/notes/dotemacs) | [リンク](https://github.com/kissge/.emacs.d) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
