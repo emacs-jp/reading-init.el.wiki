@@ -1,2 +1,3 @@
 - [公式ページ](http://emacs-jp.github.io/reading-init.el/)
-- [リクエスト](wiki/Request) - 読みたいinit.elのリクエストはこちらから
+- [[init.el読書会のページの動かし方|init.el読書会のページの動かし方]]
+- [[リクエスト|Request]] - 読みたいinit.elのリクエストはこちらから
