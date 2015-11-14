@@ -54,7 +54,7 @@
 | hober         | 3350                   | kosh04        | [色々](http://edward.oconnor.cx/elisp/)  | [リンク](http://edward.oconnor.cx/config/.emacs) |
 | russel        | 3226                   | kosh04        | [cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
 | jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
-| nasa9084      | 799                    | kosh04        |      | [リンク](https://github.com/nasa9084/emacs) |
+| nasa9084      | 799                    | kosh04        | 第56回終了     | [リンク](https://github.com/nasa9084/emacs) |
 | nishikawasasaki | 2468                 | kosh04        |      | [リンク](https://github.com/nishikawasasaki/dots/tree/master/.emacs.d) |
 | jcinnamond    | 715                    | kosh04        |      | [リンク](https://github.com/jcinnamond/emacs) |
 | daimrod       | 2323 (init.el+config/) | kosh04        | [emacs-parallel](https://github.com/daimrod/emacs-parallel)作者 | [リンク](https://github.com/daimrod/Emacs-config) |
@@ -62,13 +62,13 @@
 | ananthakumaran| 1076 (init*.el)        | kosh04        | [Tide](https://github.com/ananthakumaran/tide)作者 | [リンク](https://github.com/ananthakumaran/dotfiles) |
 | yaruopooner   | 1915                   | kosh04        | ファイル数が多い | [リンク](https://github.com/yaruopooner/my-dot-emacs) |
 | AndreaCrotti  | 3123                   | kosh04        |      | [リンク](https://github.com/AndreaCrotti/Emacs-configuration) |
-| akisute3      | 2978                   | kosh04        | [Qiita記事](http://qiita.com/akisute3@github/items/7dce94f770e6f3f0b26c) | [リンク](https://github.com/akisute3/dotfiles) |
+| akisute3      | 2978                   | kosh04        | 第57回終了<br>[Qiita記事](http://qiita.com/akisute3@github/items/7dce94f770e6f3f0b26c) | [リンク](https://github.com/akisute3/dotfiles) |
 | dominikh      | 1162                   | kosh04        | [go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
 | grafov        | 342                    | kosh04        |      | [リンク](https://github.com/grafov/dotemacs) |
 | ffevotte      | 3401                   | kosh04        | [clang-tags](https://github.com/ffevotte/clang-tags)作者 | [リンク](https://github.com/ffevotte/emacs.d) |
 | l3msh0        | 807                    | kosh04        |      | [リンク](https://github.com/l3msh0/dot_emacs) |
 | mikio         | 3317                   | kosh04        |      | [リンク](https://github.com/mikio/.emacs.d) |
-| kissge        | 556                    | kosh04        | [ブログ記事](http://yo.eki.do/notes/dotemacs) | [リンク](https://github.com/kissge/.emacs.d) |
+| kissge        | 556                    | kosh04        | 第58回終了<br>[ブログ記事](http://yo.eki.do/notes/dotemacs) | [リンク](https://github.com/kissge/.emacs.d) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
