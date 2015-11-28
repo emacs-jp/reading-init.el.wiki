@@ -19,7 +19,6 @@
 | sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
 | murasesyuka   | 842                    | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
 | zk-phi        | 6003                   | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
-| masutaka      | 1675                   | kosh04        |      | [リンク](https://gist.github.com/masutaka/8177244)               |
 | DQNEO         | 803                    | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
 | dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
@@ -56,7 +55,6 @@
 | dominikh      | 1162                   | kosh04        | [go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
 | grafov        | 342                    | kosh04        |      | [リンク](https://github.com/grafov/dotemacs) |
 | ffevotte      | 3401                   | kosh04        | [clang-tags](https://github.com/ffevotte/clang-tags)作者 | [リンク](https://github.com/ffevotte/emacs.d) |
-| l3msh0        | 807                    | kosh04        |      | [リンク](https://github.com/l3msh0/dot_emacs) |
 | mikio         | 3317                   | kosh04        |      | [リンク](https://github.com/mikio/.emacs.d) |
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
 | shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
@@ -69,6 +67,8 @@
 | nasa9084      | 799                    | kosh04        | 第56回終了     | [リンク](https://github.com/nasa9084/emacs) |
 | akisute3      | 2978                   | kosh04        | 第57回終了<br>[Qiita記事](http://qiita.com/akisute3@github/items/7dce94f770e6f3f0b26c) | [リンク](https://github.com/akisute3/dotfiles) |
 | kissge        | 556                    | kosh04        | 第58回終了<br>[ブログ記事](http://yo.eki.do/notes/dotemacs) | [リンク](https://github.com/kissge/.emacs.d) |
+| masutaka      | 1675                   | kosh04        | 第59回終了     | [リンク](https://gist.github.com/masutaka/8177244)               |
+| l3msh0        | 807                    | kosh04        | 第60回終了     | [リンク](https://github.com/l3msh0/dot_emacs) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
