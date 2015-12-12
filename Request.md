@@ -26,7 +26,6 @@
 | jwiegley      | 7111 (init.el:3835)    | kosh04        | [use-package](https://github.com/jwiegley/use-package)作者 | [リンク](https://github.com/jwiegley/dot-emacs) |
 | Wilfred       | 3758 <br>(init.org+user-lisp/) | kosh04    | ag.el作者 | [リンク](https://github.com/Wilfred/.emacs.d) |
 | fukamachi     | 548                    | kosh04        |      | [リンク](https://github.com/fukamachi/.emacs.d) |
-| cjohansen     | 5888                   | kosh04        |      | [リンク](https://github.com/cjohansen/.emacs.d) |
 | technomancy   | 3818                   | kosh04        |      | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
 | travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
 | alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
@@ -69,6 +68,7 @@
 | kissge        | 556                    | kosh04        | 第58回終了<br>[ブログ記事](http://yo.eki.do/notes/dotemacs) | [リンク](https://github.com/kissge/.emacs.d) |
 | masutaka      | 1675                   | kosh04        | 第59回終了     | [リンク](https://gist.github.com/masutaka/8177244)               |
 | l3msh0        | 807                    | kosh04        | 第60回終了     | [リンク](https://github.com/l3msh0/dot_emacs) |
+| cjohansen     | 5888                   | kosh04        | 第62回,第63回<br>終了     | [リンク](https://github.com/cjohansen/.emacs.d) |
 | ...           | ...                    | ...           | ...  | ...                                                              |
 
 ## 参考
