@@ -76,6 +76,7 @@
 | DQNEO         | 821                    | kosh04        |               | [リンク](https://github.com/DQNEO/dotfiles) |
 | Cestdiego     | 2912                   | kosh04        | [sweetgreen](https://github.com/CestDiego/sweetgreen.el)作者 | [リンク](https://github.com/CestDiego/.emacs.d) |
 | 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | [リンク](https://github.com/10sr/dotfiles) |
+| j8takagi      | 1218 (init.el:675)     | j8takagi      | [Qiita記事1](http://qiita.com/j8takagi/items/504ccb86921695bdec13)、[Qiita記事2](http://qiita.com/j8takagi/items/50afc3a5f2fdc0f1c0a0) | [リンク](https://github.com/j8takagi/.emacs.d) |
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
 | shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
 | hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
