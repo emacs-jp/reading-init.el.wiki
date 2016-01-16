@@ -13,7 +13,6 @@
 - 読まれたinit.elは順次リストから削除します。
 
 ## リスト
-
 | 誰のinit.el?  | 登録時点の<br>行数(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
 | sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
@@ -25,12 +24,10 @@
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs) |
 | jwiegley      | 7111 (init.el:3835)    | kosh04        | [use-package](https://github.com/jwiegley/use-package)作者 | [リンク](https://github.com/jwiegley/dot-emacs) |
 | Wilfred       | 3758 <br>(init.org+user-lisp/) | kosh04    | ag.el作者 | [リンク](https://github.com/Wilfred/.emacs.d) |
-| fukamachi     | 548                    | kosh04        |      | [リンク](https://github.com/fukamachi/.emacs.d) |
 | technomancy   | 3818                   | kosh04        |      | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
 | travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
 | alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
 | stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
-| tomjakubowski | 1234                   | kosh04        |      | [リンク](https://github.com/tomjakubowski/.emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
 | travail       | 435                    | kosh04        |      | [リンク](https://github.com/travail/dotfiles) |
 | bodil         | 2700                   | kosh04        |      | [リンク](https://github.com/bodil/emacs.d) |
@@ -51,7 +48,6 @@
 | ananthakumaran| 1076 (init*.el)        | kosh04        | [Tide](https://github.com/ananthakumaran/tide)作者 | [リンク](https://github.com/ananthakumaran/dotfiles) |
 | yaruopooner   | 1915                   | kosh04        | ファイル数が多い | [リンク](https://github.com/yaruopooner/my-dot-emacs) |
 | AndreaCrotti  | 3123                   | kosh04        |      | [リンク](https://github.com/AndreaCrotti/Emacs-configuration) |
-| dominikh      | 1162                   | kosh04        | [go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
 | grafov        | 342                    | kosh04        |      | [リンク](https://github.com/grafov/dotemacs) |
 | ffevotte      | 3401                   | kosh04        | [clang-tags](https://github.com/ffevotte/clang-tags)作者 | [リンク](https://github.com/ffevotte/emacs.d) |
 | mikio         | 3317                   | kosh04        |      | [リンク](https://github.com/mikio/.emacs.d) |
@@ -91,7 +87,10 @@
 | masutaka      | 1675                   | kosh04        | 第59回終了     | [リンク](https://gist.github.com/masutaka/8177244)               |
 | l3msh0        | 807                    | kosh04        | 第60回終了     | [リンク](https://github.com/l3msh0/dot_emacs) |
 | cjohansen     | 5888                   | kosh04        | 第62回,第63回<br>終了     | [リンク](https://github.com/cjohansen/.emacs.d) |
-| ...           | ...                    | ...           | ...  | ...                                                              |
+| dominikh      | 1162                   | kosh04        | 第64回終了<br>[go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
+| fukamachi     | 548                    | kosh04        | 第65回終了     | [リンク](https://github.com/fukamachi/.emacs.d) |
+| tomjakubowski | 1234                   | kosh04        | 第66回終了     | [リンク](https://github.com/tomjakubowski/.emacs.d) |
+| ...           | ...                    | ...           | ...  |...                                                              |
 
 ## 参考
 
