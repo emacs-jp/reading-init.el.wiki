@@ -73,6 +73,11 @@
 | Cestdiego     | 2912                   | kosh04        | [sweetgreen](https://github.com/CestDiego/sweetgreen.el)作者 | [リンク](https://github.com/CestDiego/.emacs.d) |
 | 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | [リンク](https://github.com/10sr/dotfiles) |
 | j8takagi      | 1218 (init.el:675)     | j8takagi      | [Qiita記事1](http://qiita.com/j8takagi/items/504ccb86921695bdec13)、[Qiita記事2](http://qiita.com/j8takagi/items/50afc3a5f2fdc0f1c0a0) | [リンク](https://github.com/j8takagi/.emacs.d) |
+| kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
+| sanryuu       | 649                    | kosh04        |               | [リンク](https://github.com/sanryuu/emacs.d) |
+| milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
+| edmistond     | 688                    | kosh04        |               | [リンク](https://github.com/edmistond/.emacs.d) |
+| mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
 | shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
 | hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
@@ -91,6 +96,7 @@
 | fukamachi     | 548                    | kosh04        | 第65回終了     | [リンク](https://github.com/fukamachi/.emacs.d) |
 | tomjakubowski | 1234                   | kosh04        | 第66回終了     | [リンク](https://github.com/tomjakubowski/.emacs.d) |
 | ...           | ...                    | ...           | ...  |...                                                              |
+
 
 ## 参考
 
