@@ -78,6 +78,7 @@
 | milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
 | edmistond     | 688                    | kosh04        |               | [リンク](https://github.com/edmistond/.emacs.d) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
+| spacemacs     | 36017                  | kosh04        |               | [リンク](https://github.com/syl20bnr/spacemacs) | 
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
 | shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
 | hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
