@@ -94,7 +94,7 @@
 | dominikh      | 1162                   | kosh04        | 第64回終了<br>[go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
 | fukamachi     | 548                    | kosh04        | 第65回終了     | [リンク](https://github.com/fukamachi/.emacs.d) |
 | tomjakubowski | 1234                   | kosh04        | 第66回終了     | [リンク](https://github.com/tomjakubowski/.emacs.d) |
-| sviridov      | 1126                   | kosh04        | 第66回終了<br>[undercover.el](https://github.com/sviridov/undercover.el)作者  | [リンク](https://github.com/sviridov/.emacs.d)   |
+| sviridov      | 1126                   | kosh04        | 第67回終了<br>[undercover.el](https://github.com/sviridov/undercover.el)作者  | [リンク](https://github.com/sviridov/.emacs.d)   |
 | ...           | ...                    | ...           | ...  |...                                                              |
 
 
