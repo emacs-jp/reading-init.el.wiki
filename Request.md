@@ -15,10 +15,14 @@
 ## リスト
 | 誰のinit.el?  | 登録時点の<br>行数(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
-| sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
+| k-ori         | 125                    | kosh04        |      | [リンク](https://github.com/k-ori/dotfiles)      |
+| grafov        | 342                    | kosh04        |      | [リンク](https://github.com/grafov/dotemacs) |
+| travail       | 435                    | kosh04        |      | [リンク](https://github.com/travail/dotfiles) |
+| stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
 | murasesyuka   | 842                    | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
-| zk-phi        | 6003                   | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
 | DQNEO         | 803                    | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
+| sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
+| zk-phi        | 6003                   | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
 | ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
 | dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs) |
@@ -27,19 +31,15 @@
 | technomancy   | 3818                   | kosh04        |      | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
 | travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
 | alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
-| stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
-| travail       | 435                    | kosh04        |      | [リンク](https://github.com/travail/dotfiles) |
 | bodil         | 2700                   | kosh04        |      | [リンク](https://github.com/bodil/emacs.d) |
 | yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
-| k-ori         | 125                    | kosh04        |      | [リンク](https://github.com/k-ori/dotfiles)      |
-| expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
-| sviridov      | 1126                   | kosh04        | [undercover.el](https://github.com/sviridov/undercover.el)作者  | [リンク](https://github.com/sviridov/.emacs.d)   |
 | zk            | 599                    | kosh04        | [clojuredocs](https://github.com/zk/clojuredocs)作者 | [リンク](https://github.com/zk/dotfiles) |
-| lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
 | tonini        | 1678                   | kosh04        | [alchemist.el](https://github.com/tonini/alchemist.el)作者 | [リンク](https://github.com/tonini/emacs.d) |
-| hober         | 3350                   | kosh04        | [色々](http://edward.oconnor.cx/elisp/)  | [リンク](http://edward.oconnor.cx/config/.emacs) |
 | russel        | 3226                   | kosh04        | [cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
+| hober         | 3350                   | kosh04        | [色々](http://edward.oconnor.cx/elisp/)  | [リンク](http://edward.oconnor.cx/config/.emacs) |
+| expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
+| lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
 | jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
 | nishikawasasaki | 2468                 | kosh04        |      | [リンク](https://github.com/nishikawasasaki/dots/tree/master/.emacs.d) |
 | jcinnamond    | 715                    | kosh04        |      | [リンク](https://github.com/jcinnamond/emacs) |
@@ -48,32 +48,30 @@
 | ananthakumaran| 1076 (init*.el)        | kosh04        | [Tide](https://github.com/ananthakumaran/tide)作者 | [リンク](https://github.com/ananthakumaran/dotfiles) |
 | yaruopooner   | 1915                   | kosh04        | ファイル数が多い | [リンク](https://github.com/yaruopooner/my-dot-emacs) |
 | AndreaCrotti  | 3123                   | kosh04        |      | [リンク](https://github.com/AndreaCrotti/Emacs-configuration) |
-| grafov        | 342                    | kosh04        |      | [リンク](https://github.com/grafov/dotemacs) |
 | ffevotte      | 3401                   | kosh04        | [clang-tags](https://github.com/ffevotte/clang-tags)作者 | [リンク](https://github.com/ffevotte/emacs.d) |
 | mikio         | 3317                   | kosh04        |      | [リンク](https://github.com/mikio/.emacs.d) |
 | quantumman    | 3556                   | kosh04        |               | [リンク](https://github.com/quantumman/emacs.d) |
-| ayato-p       | 872                    | kosh04        |               | [リンク](https://github.com/ayato-p/.emacs.d) |
+| tanakh        | 139                    | kosh04        |               | [リンク](https://github.com/tanakh/.emacs.d) |
+| leque         | 313 (init.el)          | kosh04        |               | [リンク](https://github.com/leque/dot.emacs) |
 | ahyatt        | 632                    | kosh04        | [websocket](https://github.com/ahyatt/emacs-websocket)作者 | [リンク](https://github.com/ahyatt/emacs-setup) |
 | benma         | 853                    | kosh04        | [visual-regexp](https://github.com/benma/visual-regexp.el)作者 | [リンク](https://github.com/benma/emacs.d) |
-| tanakh        | 139                    | kosh04        |               | [リンク](https://github.com/tanakh/.emacs.d) |
-| camsaul       | 1542                   | kosh04        |               | [リンク](https://github.com/camsaul/emacs-dir-2.0) |
-| dleslie       | 981                    | kosh04        |               | [リンク](https://github.com/dleslie/emacs.d) |
+| shamison258   | 235                    | kosh04        |               | [リンク](https://github.com/shamison258/.emacs.d) |
 | skx           | 503 (init.md)          | kosh04        |               | [リンク](https://github.com/skx/dotfiles) |
-| yuttie        | 1567                   | kosh04        | [initchart](https://github.com/yuttie/initchart)作者 | [リンク](https://github.com/yuttie/dot-emacs) |
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
+| ayato-p       | 872                    | kosh04        |               | [リンク](https://github.com/ayato-p/.emacs.d) |
+| dleslie       | 981                    | kosh04        |               | [リンク](https://github.com/dleslie/emacs.d) |
+| camsaul       | 1542                   | kosh04        |               | [リンク](https://github.com/camsaul/emacs-dir-2.0) |
+| yuttie        | 1567                   | kosh04        | [initchart](https://github.com/yuttie/initchart)作者 | [リンク](https://github.com/yuttie/dot-emacs) |
 | vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | [リンク](https://github.com/vermiculus/dotfiles) |
 | tnoda         | 3255 (tnoda.org)       | kosh04        |               | [リンク](https://github.com/tnoda/.emacs.d) |
-| shamison258   | 235                    | kosh04        |               | [リンク](https://github.com/shamison258/.emacs.d) |
-| leque         | 313 (init.el)          | kosh04        |               | [リンク](https://github.com/leque/dot.emacs) |
-| kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
+| howardabrams  | 744                    | kosh04        | [demo-it](https://github.com/howardabrams/demo-it)作者 | [リンク](https://github.com/howardabrams/dot-files) |
 | jordonbiondo  | 2359                   | kosh04        | [ample-theme](https://github.com/jordonbiondo/ample-theme)作者 | [リンク](https://github.com/jordonbiondo/.emacs.d) |
 | Ivanmalison   | 2873                   | kosh04        | [multi-line](https://github.com/IvanMalison/multi-line)作者 | [リンク](https://github.com/IvanMalison/.emacs.d) |
-| howardabrams  | 744                    | kosh04        | [demo-it](https://github.com/howardabrams/demo-it)作者 | [リンク](https://github.com/howardabrams/dot-files) |
-| DQNEO         | 821                    | kosh04        |               | [リンク](https://github.com/DQNEO/dotfiles) |
+| j8takagi      | 1218 (init.el:675)     | j8takagi      | [Qiita記事1](http://qiita.com/j8takagi/items/504ccb86921695bdec13)、[Qiita記事2](http://qiita.com/j8takagi/items/50afc3a5f2fdc0f1c0a0) | [リンク](https://github.com/j8takagi/.emacs.d) |
 | Cestdiego     | 2912                   | kosh04        | [sweetgreen](https://github.com/CestDiego/sweetgreen.el)作者 | [リンク](https://github.com/CestDiego/.emacs.d) |
 | 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | [リンク](https://github.com/10sr/dotfiles) |
-| j8takagi      | 1218 (init.el:675)     | j8takagi      | [Qiita記事1](http://qiita.com/j8takagi/items/504ccb86921695bdec13)、[Qiita記事2](http://qiita.com/j8takagi/items/50afc3a5f2fdc0f1c0a0) | [リンク](https://github.com/j8takagi/.emacs.d) |
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
+| kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
 | sanryuu       | 649                    | kosh04        |               | [リンク](https://github.com/sanryuu/emacs.d) |
 | milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
 | edmistond     | 688                    | kosh04        |               | [リンク](https://github.com/edmistond/.emacs.d) |
@@ -96,7 +94,9 @@
 | dominikh      | 1162                   | kosh04        | 第64回終了<br>[go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
 | fukamachi     | 548                    | kosh04        | 第65回終了     | [リンク](https://github.com/fukamachi/.emacs.d) |
 | tomjakubowski | 1234                   | kosh04        | 第66回終了     | [リンク](https://github.com/tomjakubowski/.emacs.d) |
+| sviridov      | 1126                   | kosh04        | 第66回終了<br>[undercover.el](https://github.com/sviridov/undercover.el)作者  | [リンク](https://github.com/sviridov/.emacs.d)   |
 | ...           | ...                    | ...           | ...  |...                                                              |
+
 
 
 ## 参考
