@@ -35,7 +35,6 @@
 | bodil         | 2700                   | kosh04        |      | [リンク](https://github.com/bodil/emacs.d) |
 | yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
 | zk            | 599                    | kosh04        | [clojuredocs](https://github.com/zk/clojuredocs)作者 | [リンク](https://github.com/zk/dotfiles) |
-| tonini        | 1678                   | kosh04        | [alchemist.el](https://github.com/tonini/alchemist.el)作者 | [リンク](https://github.com/tonini/emacs.d) |
 | russel        | 3226                   | kosh04        | [cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
 | hober         | 3350                   | kosh04        | [色々](http://edward.oconnor.cx/elisp/)  | [リンク](http://edward.oconnor.cx/config/.emacs) |
 | expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
@@ -90,6 +89,7 @@
 | kissge        | 556                    | kosh04        | 第58回終了<br>[ブログ記事](http://yo.eki.do/notes/dotemacs) | [リンク](https://github.com/kissge/.emacs.d) |
 | masutaka      | 1675                   | kosh04        | 第59回終了     | [リンク](https://gist.github.com/masutaka/8177244)               |
 | l3msh0        | 807                    | kosh04        | 第60回終了     | [リンク](https://github.com/l3msh0/dot_emacs) |
+| tonini        | 1678                   | kosh04        | 第61回終了<br>[alchemist.el](https://github.com/tonini/alchemist.el)作者 | [リンク](https://github.com/tonini/emacs.d) |
 | cjohansen     | 5888                   | kosh04        | 第62回,第63回<br>終了     | [リンク](https://github.com/cjohansen/.emacs.d) |
 | dominikh      | 1162                   | kosh04        | 第64回終了<br>[go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
 | fukamachi     | 548                    | kosh04        | 第65回終了     | [リンク](https://github.com/fukamachi/.emacs.d) |
