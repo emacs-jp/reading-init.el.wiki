@@ -36,8 +36,8 @@ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 ```
 
 **NOTE:**
-Ubuntuは `.bash_profile`を`.bashrc`に変更してください
-Zshを使っている場合は`.bash_profile`を`.zshrc`に変更してください
+Ubuntuは `.bash_profile`を`.bashrc`に変更してください。
+Zshを使っている場合は`.bash_profile`を`.zshrc`に変更してください。
 <br>
 
 直接エディタで設定を書く場合は以下のものを`~/.bash_profile`に貼りましょう。
