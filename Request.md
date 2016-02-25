@@ -61,7 +61,6 @@
 | dleslie       | 981                    | kosh04        |               | [リンク](https://github.com/dleslie/emacs.d) |
 | camsaul       | 1542                   | kosh04        |               | [リンク](https://github.com/camsaul/emacs-dir-2.0) |
 | vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | [リンク](https://github.com/vermiculus/dotfiles) |
-| tnoda         | 3255 (tnoda.org)       | kosh04        |               | [リンク](https://github.com/tnoda/.emacs.d) |
 | howardabrams  | 744                    | kosh04        | [demo-it](https://github.com/howardabrams/demo-it)作者 | [リンク](https://github.com/howardabrams/dot-files) |
 | jordonbiondo  | 2359                   | kosh04        | [ample-theme](https://github.com/jordonbiondo/ample-theme)作者 | [リンク](https://github.com/jordonbiondo/.emacs.d) |
 | Ivanmalison   | 2873                   | kosh04        | [multi-line](https://github.com/IvanMalison/multi-line)作者 | [リンク](https://github.com/IvanMalison/.emacs.d) |
@@ -95,6 +94,7 @@
 | sviridov      | 1126                   | kosh04        | 第67回終了<br>[undercover.el](https://github.com/sviridov/undercover.el)作者  | [リンク](https://github.com/sviridov/.emacs.d)   |
 | j8takagi      | 1218 (init.el:675)     | j8takagi      | 第70回終了<br>[Qiita記事1](http://qiita.com/j8takagi/items/504ccb86921695bdec13)、[Qiita記事2](http://qiita.com/j8takagi/items/50afc3a5f2fdc0f1c0a0) | [リンク](https://github.com/j8takagi/.emacs.d) |
 | yuttie        | 1567                   | kosh04        | 第71回終了<br>[initchart](https://github.com/yuttie/initchart)作者 | [リンク](https://github.com/yuttie/dot-emacs) |
+| tnoda         | 3255 (tnoda.org)       | kosh04        | 第72回終了           | [リンク](https://github.com/tnoda/.emacs.d) |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 
