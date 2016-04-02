@@ -67,7 +67,15 @@
 | milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
 | edmistond     | 688                    | kosh04        |               | [リンク](https://github.com/edmistond/.emacs.d) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
-| spacemacs     | 36017                  | kosh04        |               | [リンク](https://github.com/syl20bnr/spacemacs) | 
+| spacemacs     | 36017                  | kosh04        |               | [リンク](https://github.com/syl20bnr/spacemacs) |
+| rexim         | 517                    | kosh04        |               | [リンク](https://github.com/rexim/dotfiles)     |
+| noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
+| ytkt          | 260                    | kosh04        |               | [リンク](https://github.com/ytkt/.emacs.d)      |
+| kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | [リンク](https://github.com/kskkwn/.emacs.d) |
+| stardiviner   | 33169                  | kosh04        | 571MB         | [リンク](https://github.com/stardiviner/emacs.d) |
+| lolosssss     | 3280                   | kosh04        |               | [リンク](https://github.com/lolosssss/.emacs.d) |
+| snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
+| glaysher      | 864                    | kosh04        |               | [リンク](http://www.elliotglaysher.org/emacs/) |
 | hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
 | shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
 | hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
