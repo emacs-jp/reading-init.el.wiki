@@ -41,7 +41,6 @@
 | lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
 | jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
 | jcinnamond    | 715                    | kosh04        |      | [リンク](https://github.com/jcinnamond/emacs) |
-| daimrod       | 2323 (init.el+config/) | kosh04        | [emacs-parallel](https://github.com/daimrod/emacs-parallel)作者 | [リンク](https://github.com/daimrod/Emacs-config) |
 | magnars       | 2710 (init.el+settings/) | kosh04      | [dash.el](https://github.com/magnars/dash.el)作者 | [リンク](https://github.com/magnars/.emacs.d) |
 | yaruopooner   | 1915                   | kosh04        | ファイル数が多い | [リンク](https://github.com/yaruopooner/my-dot-emacs) |
 | AndreaCrotti  | 3123                   | kosh04        |      | [リンク](https://github.com/AndreaCrotti/Emacs-configuration) |
@@ -91,6 +90,7 @@
 | j8takagi      | 1218 (init.el:675)     | j8takagi      | 第70回終了<br>[Qiita記事1](http://qiita.com/j8takagi/items/504ccb86921695bdec13)、[Qiita記事2](http://qiita.com/j8takagi/items/50afc3a5f2fdc0f1c0a0) | [リンク](https://github.com/j8takagi/.emacs.d) |
 | yuttie        | 1567                   | kosh04        | 第71回終了<br>[initchart](https://github.com/yuttie/initchart)作者 | [リンク](https://github.com/yuttie/dot-emacs) |
 | tnoda         | 3255 (tnoda.org)       | kosh04        | 第72回終了     | [リンク](https://github.com/tnoda/.emacs.d) |
+| daimrod       | 2323 (init.el+config/) | kosh04        | 第73回終了<br>[emacs-parallel](https://github.com/daimrod/emacs-parallel)作者 | [リンク](https://github.com/daimrod/Emacs-config) |
 | nishikawasasaki | 2468                 | kosh04        | 第74回終了     | [リンク](https://github.com/nishikawasasaki/dots/tree/master/.emacs.d) |
 | camsaul       | 1542                   | kosh04        | 第75回終了     | [リンク](https://github.com/camsaul/emacs-dir-2.0) |
 | ananthakumaran| 1076 (init*.el)        | kosh04        | 第76回終了<br>[Tide](https://github.com/ananthakumaran/tide)作者 | [リンク](https://github.com/ananthakumaran/dotfiles) |
