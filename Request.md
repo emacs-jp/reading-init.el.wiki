@@ -23,7 +23,6 @@
 | DQNEO         | 803                    | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
 | zk-phi        | 6003                   | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
-| ejmr          | 1731                   | kosh04        | php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
 | dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs) |
 | jwiegley      | 7111 (init.el:3835)    | kosh04        | [use-package](https://github.com/jwiegley/use-package)作者 | [リンク](https://github.com/jwiegley/dot-emacs) |
@@ -35,12 +34,10 @@
 | bodil         | 2700                   | kosh04        |      | [リンク](https://github.com/bodil/emacs.d) |
 | yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
 | zk            | 599                    | kosh04        | [clojuredocs](https://github.com/zk/clojuredocs)作者 | [リンク](https://github.com/zk/dotfiles) |
-| russel        | 3226                   | kosh04        | [cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
 | hober         | 3350                   | kosh04        | [色々](http://edward.oconnor.cx/elisp/)  | [リンク](http://edward.oconnor.cx/config/.emacs) |
 | expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
 | lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
 | jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
-| jcinnamond    | 715                    | kosh04        |      | [リンク](https://github.com/jcinnamond/emacs) |
 | magnars       | 2710 (init.el+settings/) | kosh04      | [dash.el](https://github.com/magnars/dash.el)作者 | [リンク](https://github.com/magnars/.emacs.d) |
 | yaruopooner   | 1915                   | kosh04        | ファイル数が多い | [リンク](https://github.com/yaruopooner/my-dot-emacs) |
 | AndreaCrotti  | 3123                   | kosh04        |      | [リンク](https://github.com/AndreaCrotti/Emacs-configuration) |
@@ -103,6 +100,9 @@
 | camsaul       | 1542                   | kosh04        | 第75回終了     | [リンク](https://github.com/camsaul/emacs-dir-2.0) |
 | ananthakumaran| 1076 (init*.el)        | kosh04        | 第76回終了<br>[Tide](https://github.com/ananthakumaran/tide)作者 | [リンク](https://github.com/ananthakumaran/dotfiles) |
 | ffevotte      | 3401                   | kosh04        | 第77回終了<br>[clang-tags](https://github.com/ffevotte/clang-tags)作者 | [リンク](https://github.com/ffevotte/emacs.d) |
+| russel        | 3226                   | kosh04        | 第78回終了<br>[cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
+| jcinnamond    | 715                    | kosh04        | 第79回終了<br> |[リンク](https://github.com/jcinnamond/emacs) |
+| ejmr          | 1731                   | kosh04        | 第80回終了<br>php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 
