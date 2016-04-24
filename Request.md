@@ -20,7 +20,6 @@
 | travail       | 435                    | kosh04        |      | [リンク](https://github.com/travail/dotfiles) |
 | stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
 | murasesyuka   | 842                    | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
-| DQNEO         | 803                    | kosh04        |      | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
 | zk-phi        | 6003                   | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
 | dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
@@ -60,7 +59,6 @@
 | 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | [リンク](https://github.com/10sr/dotfiles) |
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
-| sanryuu       | 649                    | kosh04        |               | [リンク](https://github.com/sanryuu/emacs.d) |
 | milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
 | edmistond     | 688                    | kosh04        |               | [リンク](https://github.com/edmistond/.emacs.d) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
@@ -103,6 +101,8 @@
 | russel        | 3226                   | kosh04        | 第78回終了<br>[cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
 | jcinnamond    | 715                    | kosh04        | 第79回終了<br> |[リンク](https://github.com/jcinnamond/emacs) |
 | ejmr          | 1731                   | kosh04        | 第80回終了<br>php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
+| sanryuu       | 649                    | kosh04        | 第81回終了     | [リンク](https://github.com/sanryuu/emacs.d) |
+| DQNEO         | 803                    | kosh04        | 第81回終了 | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 
