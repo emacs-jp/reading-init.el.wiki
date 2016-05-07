@@ -45,11 +45,9 @@
 | tanakh        | 139                    | kosh04        |               | [リンク](https://github.com/tanakh/.emacs.d) |
 | leque         | 313 (init.el)          | kosh04        |               | [リンク](https://github.com/leque/dot.emacs) |
 | ahyatt        | 632                    | kosh04        | [websocket](https://github.com/ahyatt/emacs-websocket)作者 | [リンク](https://github.com/ahyatt/emacs-setup) |
-| benma         | 853                    | kosh04        | [visual-regexp](https://github.com/benma/visual-regexp.el)作者 | [リンク](https://github.com/benma/emacs.d) |
 | shamison258   | 235                    | kosh04        |               | [リンク](https://github.com/shamison258/.emacs.d) |
 | skx           | 503 (init.md)          | kosh04        |               | [リンク](https://github.com/skx/dotfiles) |
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
-| ayato-p       | 872                    | kosh04        |               | [リンク](https://github.com/ayato-p/.emacs.d) |
 | dleslie       | 981                    | kosh04        |               | [リンク](https://github.com/dleslie/emacs.d) |
 | vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | [リンク](https://github.com/vermiculus/dotfiles) |
 | howardabrams  | 744                    | kosh04        | [demo-it](https://github.com/howardabrams/demo-it)作者 | [リンク](https://github.com/howardabrams/dot-files) |
@@ -102,7 +100,9 @@
 | jcinnamond    | 715                    | kosh04        | 第79回終了<br> |[リンク](https://github.com/jcinnamond/emacs) |
 | ejmr          | 1731                   | kosh04        | 第80回終了<br>php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
 | sanryuu       | 649                    | kosh04        | 第81回終了     | [リンク](https://github.com/sanryuu/emacs.d) |
-| DQNEO         | 803                    | kosh04        | 第81回終了 | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
+| DQNEO         | 803                    | kosh04        | 第81回終了     | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
+| benma         | 853                    | kosh04        | 第82回終了<br>[visual-regexp](https://github.com/benma/visual-regexp.el)作者 | [リンク](https://github.com/benma/emacs.d) |
+| ayato-p       | 872                    | kosh04        | 第83回終了     | [リンク](https://github.com/ayato-p/dotfiles) |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 
