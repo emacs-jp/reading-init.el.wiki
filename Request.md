@@ -18,8 +18,6 @@
 | k-ori         | 125                    | kosh04        |      | [リンク](https://github.com/k-ori/dotfiles)      |
 | grafov        | 342                    | kosh04        |      | [リンク](https://github.com/grafov/dotemacs) |
 | travail       | 435                    | kosh04        |      | [リンク](https://github.com/travail/dotfiles) |
-| stefano-m     | 810                    | kosh04        |      | [リンク](https://notabug.org/stefano-m/.emacs.d) |
-| murasesyuka   | 842                    | kosh04        |      | [リンク](https://github.com/murasesyuka/dotemacs)                |
 | sakito        | 6517                   | kosh04        |      | [リンク](https://bitbucket.org/sakito/dot.emacs.d/)              |
 | zk-phi        | 6003                   | kosh04        |      | [リンク](https://github.com/zk-phi/dotfiles/blob/master/emacs)   |
 | dholm         | 10286                  | pogin503      |      | [リンク](https://github.com/dholm/dotemacs)                      |
@@ -47,7 +45,6 @@
 | ahyatt        | 632                    | kosh04        | [websocket](https://github.com/ahyatt/emacs-websocket)作者 | [リンク](https://github.com/ahyatt/emacs-setup) |
 | shamison258   | 235                    | kosh04        |               | [リンク](https://github.com/shamison258/.emacs.d) |
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
-| dleslie       | 981                    | kosh04        |               | [リンク](https://github.com/dleslie/emacs.d) |
 | vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | [リンク](https://github.com/vermiculus/dotfiles) |
 | howardabrams  | 744                    | kosh04        | [demo-it](https://github.com/howardabrams/demo-it)作者 | [リンク](https://github.com/howardabrams/dot-files) |
 | jordonbiondo  | 2359                   | kosh04        | [ample-theme](https://github.com/jordonbiondo/ample-theme)作者 | [リンク](https://github.com/jordonbiondo/.emacs.d) |
@@ -103,6 +100,9 @@
 | benma         | 853                    | kosh04        | 第82回終了<br>[visual-regexp](https://github.com/benma/visual-regexp.el)作者 | [リンク](https://github.com/benma/emacs.d) |
 | ayato-p       | 872                    | kosh04        | 第83回終了     | [リンク](https://github.com/ayato-p/dotfiles) |
 | skx           | 503 (init.md)          | kosh04        | 第84回終了     | [リンク](https://github.com/skx/dotfiles) |
+| murasesyuka   | 842                    | kosh04        | 第85回終了     | [リンク](https://github.com/murasesyuka/dotemacs)                |
+| dleslie       | 981                    | kosh04        | 第86回終了     | [リンク](https://github.com/dleslie/emacs.d) |
+| stefano-m     | 810                    | kosh04        | 第87回終了     | [リンク](https://notabug.org/stefano-m/.emacs.d) |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 
