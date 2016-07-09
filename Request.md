@@ -65,44 +65,6 @@
 | lolosssss     | 3280                   | kosh04        |               | [リンク](https://github.com/lolosssss/.emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | glaysher      | 864                    | kosh04        |               | [リンク](http://www.elliotglaysher.org/emacs/) |
-| hico-horiuchi | 418                    | hico-horiuchi | 第1回終了 | [リンク](https://github.com/hico-horiuchi/dotemacs)          |
-| shishi        |                        | kosh04        | 第48回終了 | [リンク](https://github.com/shishi/.emacs.d)                 |
-| hitode909     | 3236                   | kosh04        | 第49回終了 | [リンク](https://github.com/hitode909/emacs-config) |
-| simenheg      | 520                    | kosh04        | 第50回終了 | [リンク](https://github.com/simenheg/.emacs.d)              |
-| rejeep        | 894                    | kosh04        | 第51回終了<br>[cask](https://github.com/cask/cask)作者 | [リンク](https://github.com/rejeep/emacs) |
-| typester      | 1444                   | kosh04        | 第52回終了 | [リンク](https://github.com/typester/emacs-config)               |
-| baron         | 3758 <br>(init.el+inits/)  | pogin503      | 第53-54回終了| [リンク](https://github.com/baron/emacs)                         |
-| niku          | 589                    | kosh04        | 第55回終了 | [リンク](https://github.com/niku/uti/tree/master/.emacs.d)       |
-| nasa9084      | 799                    | kosh04        | 第56回終了     | [リンク](https://github.com/nasa9084/emacs) |
-| akisute3      | 2978                   | kosh04        | 第57回終了<br>[Qiita記事](http://qiita.com/akisute3@github/items/7dce94f770e6f3f0b26c) | [リンク](https://github.com/akisute3/dotfiles) |
-| kissge        | 556                    | kosh04        | 第58回終了<br>[ブログ記事](http://yo.eki.do/notes/dotemacs) | [リンク](https://github.com/kissge/.emacs.d) |
-| masutaka      | 1675                   | kosh04        | 第59回終了     | [リンク](https://gist.github.com/masutaka/8177244)               |
-| l3msh0        | 807                    | kosh04        | 第60回終了     | [リンク](https://github.com/l3msh0/dot_emacs) |
-| tonini        | 1678                   | kosh04        | 第61回終了<br>[alchemist.el](https://github.com/tonini/alchemist.el)作者 | [リンク](https://github.com/tonini/emacs.d) |
-| cjohansen     | 5888                   | kosh04        | 第62回,第63回<br>終了     | [リンク](https://github.com/cjohansen/.emacs.d) |
-| dominikh      | 1162                   | kosh04        | 第64回終了<br>[go-mode.el](https://github.com/dominikh/go-mode.el)作者 | [リンク](https://github.com/dominikh/dotfiles) |
-| fukamachi     | 548                    | kosh04        | 第65回終了     | [リンク](https://github.com/fukamachi/.emacs.d) |
-| tomjakubowski | 1234                   | kosh04        | 第66回終了     | [リンク](https://github.com/tomjakubowski/.emacs.d) |
-| sviridov      | 1126                   | kosh04        | 第67回終了<br>[undercover.el](https://github.com/sviridov/undercover.el)作者  | [リンク](https://github.com/sviridov/.emacs.d)   |
-| j8takagi      | 1218 (init.el:675)     | j8takagi      | 第70回終了<br>[Qiita記事1](http://qiita.com/j8takagi/items/504ccb86921695bdec13)、[Qiita記事2](http://qiita.com/j8takagi/items/50afc3a5f2fdc0f1c0a0) | [リンク](https://github.com/j8takagi/.emacs.d) |
-| yuttie        | 1567                   | kosh04        | 第71回終了<br>[initchart](https://github.com/yuttie/initchart)作者 | [リンク](https://github.com/yuttie/dot-emacs) |
-| tnoda         | 3255 (tnoda.org)       | kosh04        | 第72回終了     | [リンク](https://github.com/tnoda/.emacs.d) |
-| daimrod       | 2323 (init.el+config/) | kosh04        | 第73回終了<br>[emacs-parallel](https://github.com/daimrod/emacs-parallel)作者 | [リンク](https://github.com/daimrod/Emacs-config) |
-| nishikawasasaki | 2468                 | kosh04        | 第74回終了     | [リンク](https://github.com/nishikawasasaki/dots/tree/master/.emacs.d) |
-| camsaul       | 1542                   | kosh04        | 第75回終了     | [リンク](https://github.com/camsaul/emacs-dir-2.0) |
-| ananthakumaran| 1076 (init*.el)        | kosh04        | 第76回終了<br>[Tide](https://github.com/ananthakumaran/tide)作者 | [リンク](https://github.com/ananthakumaran/dotfiles) |
-| ffevotte      | 3401                   | kosh04        | 第77回終了<br>[clang-tags](https://github.com/ffevotte/clang-tags)作者 | [リンク](https://github.com/ffevotte/emacs.d) |
-| russel        | 3226                   | kosh04        | 第78回終了<br>[cl-git](https://github.com/russell/cl-git)作者 | [リンク](https://github.com/russell/dotfiles) |
-| jcinnamond    | 715                    | kosh04        | 第79回終了<br> |[リンク](https://github.com/jcinnamond/emacs) |
-| ejmr          | 1731                   | kosh04        | 第80回終了<br>php-modeメンテナ | [リンク](https://github.com/ejmr/DotEmacs)            |
-| sanryuu       | 649                    | kosh04        | 第81回終了     | [リンク](https://github.com/sanryuu/emacs.d) |
-| DQNEO         | 803                    | kosh04        | 第81回終了     | [リンク](https://github.com/DQNEO/dotfiles/tree/master/.emacs.d) |
-| benma         | 853                    | kosh04        | 第82回終了<br>[visual-regexp](https://github.com/benma/visual-regexp.el)作者 | [リンク](https://github.com/benma/emacs.d) |
-| ayato-p       | 872                    | kosh04        | 第83回終了     | [リンク](https://github.com/ayato-p/dotfiles) |
-| skx           | 503 (init.md)          | kosh04        | 第84回終了     | [リンク](https://github.com/skx/dotfiles) |
-| murasesyuka   | 842                    | kosh04        | 第85回終了     | [リンク](https://github.com/murasesyuka/dotemacs)                |
-| dleslie       | 981                    | kosh04        | 第86回終了     | [リンク](https://github.com/dleslie/emacs.d) |
-| stefano-m     | 810                    | kosh04        | 第87回終了     | [リンク](https://notabug.org/stefano-m/.emacs.d) |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 
