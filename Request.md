@@ -63,9 +63,8 @@
 | lolosssss     | 3280                   | kosh04        |               | [リンク](https://github.com/lolosssss/.emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | glaysher      | 864                    | kosh04        |               | [リンク](http://www.elliotglaysher.org/emacs/) |
+| supermomonga  |                        | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
 | ...           | ...                    | ...           | ... |...                                                              |
-
-
 
 ## 参考
 
