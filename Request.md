@@ -52,7 +52,7 @@
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
 | milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
-| edmistond     | 688                    | kosh04        |               | [リンク](https://github.com/edmistond/.emacs.d) |
+| edmistond     | 688                    | kosh04        |               | 第92回読了<br>[リンク](https://github.com/edmistond/.emacs.d) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
 | spacemacs     | 36017                  | kosh04        |               | [リンク](https://github.com/syl20bnr/spacemacs) |
 | rexim         | 517                    | kosh04        |               | [リンク](https://github.com/rexim/dotfiles)     |
@@ -64,6 +64,21 @@
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | glaysher      | 864                    | kosh04        |               | [リンク](http://www.elliotglaysher.org/emacs/) |
 | supermomonga  |                        | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
+| Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | [リンク](http://edward.oconnor.cx/config/.emacs) |
+| derui         | 2777                   | kosh04        | [Qiita記事](http://qiita.com/derui@github/items/24e0949149a61b06ac39) | [リンク](https://github.com/derui/dot.emacs.d) |
+| Gnouc         | 651                    | kosh04        |               | [リンク](https://github.com/Gnouc/emacs.d) |
+| Silex         | 2123                   | kosh04        | [docker.el](https://github.com/Silex/docker.el)作者 | [リンク](https://github.com/Silex/emacs-config) |
+| abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
+| chenglou      | 479                    | kosh04        |               | [リンク](https://github.com/chenglou/emacs.d) |
+| creack        | 649                    | kosh04        |               | [リンク](https://github.com/creack/dotfiles) |
+| fnwiya        | 2597                   | kosh04        | [hatena-blog-mode](https://github.com/fnwiya/hatena-blog-mode)作者 | [リンク](https://github.com/fnwiya/dotfiles) |
+| hnmx4         | 516                    | kosh04        |               | [リンク](https://github.com/hnmx4/emacs) |
+| jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
+| kovrik        | 706                    | kosh04        |               | [リンク](https://github.com/kovrik/.emacs.d) |
+| kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
+| lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
+| mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
+| nex3          | 866                    | kosh04        | [perspective.el](https://github.com/nex3/perspective-el)作者 | [リンク](https://github.com/nex3/dotfiles) |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 ## 参考
