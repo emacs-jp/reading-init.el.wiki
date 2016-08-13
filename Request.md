@@ -58,7 +58,6 @@
 | rexim         | 517                    | kosh04        |               | [リンク](https://github.com/rexim/dotfiles)     |
 | noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
 | ytkt          | 260                    | kosh04        |               | [リンク](https://github.com/ytkt/.emacs.d)      |
-| kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | [リンク](https://github.com/kskkwn/.emacs.d) |
 | stardiviner   | 33169                  | kosh04        | 571MB         | [リンク](https://github.com/stardiviner/emacs.d) |
 | lolosssss     | 3280                   | kosh04        |               | [リンク](https://github.com/lolosssss/.emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
@@ -79,6 +78,7 @@
 | lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
 | mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
 | nex3          | 866                    | kosh04        | [perspective.el](https://github.com/nex3/perspective-el)作者 | [リンク](https://github.com/nex3/dotfiles) |
+| kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | 91回終了<br>[リンク](https://github.com/kskkwn/.emacs.d) |
 | ...           | ...                    | ...           | ... |...                                                              |
 
 ## 参考
