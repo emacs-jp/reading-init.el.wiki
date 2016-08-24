@@ -47,7 +47,6 @@
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
 | vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | [リンク](https://github.com/vermiculus/dotfiles) |
 | Ivanmalison   | 2873                   | kosh04        | [multi-line](https://github.com/IvanMalison/multi-line)作者 | [リンク](https://github.com/IvanMalison/.emacs.d) |
-| Cestdiego     | 2912                   | kosh04        | [sweetgreen](https://github.com/CestDiego/sweetgreen.el)作者 | [リンク](https://github.com/CestDiego/.emacs.d) |
 | 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | [リンク](https://github.com/10sr/dotfiles) |
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
