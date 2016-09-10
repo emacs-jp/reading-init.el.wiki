@@ -63,7 +63,6 @@
 | glaysher      | 864                    | kosh04        |               | [リンク](http://www.elliotglaysher.org/emacs/) |
 | supermomonga  |                        | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
 | Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | [リンク](http://edward.oconnor.cx/config/.emacs) |
-| derui         | 2777                   | kosh04        | [Qiita記事](http://qiita.com/derui@github/items/24e0949149a61b06ac39) | [リンク](https://github.com/derui/dot.emacs.d) |
 | Gnouc         | 651                    | kosh04        |               | [リンク](https://github.com/Gnouc/emacs.d) |
 | Silex         | 2123                   | kosh04        | [docker.el](https://github.com/Silex/docker.el)作者 | [リンク](https://github.com/Silex/emacs-config) |
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
