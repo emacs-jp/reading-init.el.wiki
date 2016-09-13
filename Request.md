@@ -61,7 +61,7 @@
 | lolosssss     | 3280                   | kosh04        |               | [リンク](https://github.com/lolosssss/.emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | glaysher      | 864                    | kosh04        |               | [リンク](http://www.elliotglaysher.org/emacs/) |
-| supermomonga  |                        | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
+| supermomonga  | 1942                   | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
 | Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | [リンク](http://edward.oconnor.cx/config/.emacs) |
 | Gnouc         | 651                    | kosh04        |               | [リンク](https://github.com/Gnouc/emacs.d) |
 | Silex         | 2123                   | kosh04        | [docker.el](https://github.com/Silex/docker.el)作者 | [リンク](https://github.com/Silex/emacs-config) |
