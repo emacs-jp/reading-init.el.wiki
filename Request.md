@@ -53,8 +53,6 @@
 | milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
 | edmistond     | 688                    | kosh04        |               | 第92回読了<br>[リンク](https://github.com/edmistond/.emacs.d) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
-| spacemacs     | 36017                  | kosh04        | 100,101,102回終了      | [リンク](https://github.com/syl20bnr/spacemacs) |
-| rexim         | 517                    | kosh04        | 104回終了              | [リンク](https://github.com/rexim/dotfiles)     |
 | noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
 | ytkt          | 260                    | kosh04        |               | [リンク](https://github.com/ytkt/.emacs.d)      |
 | stardiviner   | 33169                  | kosh04        | 571MB         | [リンク](https://github.com/stardiviner/emacs.d) |
@@ -71,13 +69,15 @@
 | fnwiya        | 2597                   | kosh04        | [hatena-blog-mode](https://github.com/fnwiya/hatena-blog-mode)作者 | [リンク](https://github.com/fnwiya/dotfiles) |
 | hnmx4         | 516                    | kosh04        |               | [リンク](https://github.com/hnmx4/emacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
-| kovrik        | 706                    | kosh04        | 103回終了         | [リンク](https://github.com/kovrik/.emacs.d) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
 | lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
 | mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
 | nex3          | 866                    | kosh04        | [perspective.el](https://github.com/nex3/perspective-el)作者 | [リンク](https://github.com/nex3/dotfiles) |
 | kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | 91回終了<br>[リンク](https://github.com/kskkwn/.emacs.d) |
-| ...           | ...                    | ...           | ... |...                                                              |
+| ...           | ...                    | ...           | ... | spacemacs     | 36017                  | kosh04        | 100,101,102回終了      | [リンク](https://github.com/syl20bnr/spacemacs) |
+| kovrik        | 706                    | kosh04        | 103回終了         | [リンク](https://github.com/kovrik/.emacs.d) |
+| rexim         | 517                    | kosh04        | 104回終了              | [リンク](https://github.com/rexim/dotfiles)     |
+|...                                                              |
 
 ## 参考
 
