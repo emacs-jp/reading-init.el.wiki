@@ -74,10 +74,10 @@
 | mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
 | nex3          | 866                    | kosh04        | [perspective.el](https://github.com/nex3/perspective-el)作者 | [リンク](https://github.com/nex3/dotfiles) |
 | kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | 91回終了<br>[リンク](https://github.com/kskkwn/.emacs.d) |
-| ...           | ...                    | ...           | ... | spacemacs     | 36017                  | kosh04        | 100,101,102回終了      | [リンク](https://github.com/syl20bnr/spacemacs) |
-| kovrik        | 706                    | kosh04        | 103回終了         | [リンク](https://github.com/kovrik/.emacs.d) |
-| rexim         | 517                    | kosh04        | 104回終了              | [リンク](https://github.com/rexim/dotfiles)     |
-|...                                                              |
+| spacemacs     | 36017                  | kosh04        |               | 100,<br>101,<br>102回終了<br>[リンク](https://github.com/syl20bnr/spacemacs) |
+| kovrik        | 706                    | kosh04        |               | 103回終了<br>[リンク](https://github.com/kovrik/.emacs.d) |
+| rexim         | 517                    | kosh04        |               | 104回終了<br>[リンク](https://github.com/rexim/dotfiles)     |
+| ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
 
