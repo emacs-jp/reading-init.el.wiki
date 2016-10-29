@@ -66,7 +66,6 @@
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
 | chenglou      | 479                    | kosh04        |               | [リンク](https://github.com/chenglou/emacs.d) |
 | creack        | 649                    | kosh04        |               | [リンク](https://github.com/creack/dotfiles) |
-| fnwiya        | 2597                   | kosh04        | [hatena-blog-mode](https://github.com/fnwiya/hatena-blog-mode)作者 | [リンク](https://github.com/fnwiya/dotfiles) |
 | hnmx4         | 516                    | kosh04        |               | [リンク](https://github.com/hnmx4/emacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
@@ -77,6 +76,7 @@
 | spacemacs     | 36017                  | kosh04        |               | 100,<br>101,<br>102回終了<br>[リンク](https://github.com/syl20bnr/spacemacs) |
 | kovrik        | 706                    | kosh04        |               | 103回終了<br>[リンク](https://github.com/kovrik/.emacs.d) |
 | rexim         | 517                    | kosh04        |               | 104回終了<br>[リンク](https://github.com/rexim/dotfiles)     |
+| fnwiya        | 2597                   | kosh04        | [hatena-blog-mode](https://github.com/fnwiya/hatena-blog-mode)作者 | 105回終了<br>[リンク](https://github.com/fnwiya/dotfiles) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
