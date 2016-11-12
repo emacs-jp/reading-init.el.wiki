@@ -42,7 +42,6 @@
 | quantumman    | 3556                   | kosh04        |               | [リンク](https://github.com/quantumman/emacs.d) |
 | tanakh        | 139                    | kosh04        |               | [リンク](https://github.com/tanakh/.emacs.d) |
 | leque         | 313 (init.el)          | kosh04        |               | [リンク](https://github.com/leque/dot.emacs) |
-| ahyatt        | 632                    | kosh04        | [websocket](https://github.com/ahyatt/emacs-websocket)作者 | [リンク](https://github.com/ahyatt/emacs-setup) |
 | shamison258   | 235                    | kosh04        |               | [リンク](https://github.com/shamison258/.emacs.d) |
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
 | vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | [リンク](https://github.com/vermiculus/dotfiles) |
@@ -76,6 +75,7 @@
 | kovrik        | 706                    | kosh04        |               | 103回終了<br>[リンク](https://github.com/kovrik/.emacs.d) |
 | rexim         | 517                    | kosh04        |               | 104回終了<br>[リンク](https://github.com/rexim/dotfiles)     |
 | fnwiya        | 2597                   | kosh04        | [hatena-blog-mode](https://github.com/fnwiya/hatena-blog-mode)作者 | 105回終了<br>[リンク](https://github.com/fnwiya/dotfiles) |
+| ahyatt        | 632                    | kosh04        | [websocket](https://github.com/ahyatt/emacs-websocket)作者 | 107回終了<br>[リンク](https://github.com/ahyatt/emacs-setup) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
