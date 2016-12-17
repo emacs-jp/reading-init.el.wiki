@@ -44,7 +44,6 @@
 | leque         | 313 (init.el)          | kosh04        |               | [リンク](https://github.com/leque/dot.emacs) |
 | shamison258   | 235                    | kosh04        |               | [リンク](https://github.com/shamison258/.emacs.d) |
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
-| Ivanmalison   | 2873                   | kosh04        | [multi-line](https://github.com/IvanMalison/multi-line)作者 | [リンク](https://github.com/IvanMalison/.emacs.d) |
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
 | milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
@@ -65,7 +64,6 @@
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
 | lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
-| mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
 | nex3          | 866                    | kosh04        | [perspective.el](https://github.com/nex3/perspective-el)作者 | [リンク](https://github.com/nex3/dotfiles) |
 | glaysher      | 864                    | kosh04        |               | 88回終了<br>[リンク](http://www.elliotglaysher.org/emacs/) |
 | kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | 91回終了<br>[リンク](https://github.com/kskkwn/.emacs.d) |
@@ -74,8 +72,10 @@
 | rexim         | 517                    | kosh04        |               | 104回終了<br>[リンク](https://github.com/rexim/dotfiles)     |
 | fnwiya        | 2597                   | kosh04        | [hatena-blog-mode](https://github.com/fnwiya/hatena-blog-mode)作者 | 105回終了<br>[リンク](https://github.com/fnwiya/dotfiles) |
 | ahyatt        | 632                    | kosh04        | [websocket](https://github.com/ahyatt/emacs-websocket)作者 | 107回終了<br>[リンク](https://github.com/ahyatt/emacs-setup) |
-| vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | [リンク](https://github.com/vermiculus/dotfiles) |
-| 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | [リンク](https://github.com/10sr/dotfiles) | 
+| Ivanmalison   | 2873                   | kosh04        | [multi-line](https://github.com/IvanMalison/multi-line)作者 | 108回、<br>109回終了<br>[リンク](https://github.com/IvanMalison/.emacs.d) |
+| vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | 111回終了<br>[リンク](https://github.com/vermiculus/dotfiles) |
+| mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
+| 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | 112回終了<br>[リンク](https://github.com/10sr/dotfiles) | 
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
