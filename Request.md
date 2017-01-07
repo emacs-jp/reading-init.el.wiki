@@ -46,7 +46,6 @@
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
-| milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | [リンク](https://github.com/milkypostman/dotemacs) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
 | noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
 | ytkt          | 260                    | kosh04        |               | [リンク](https://github.com/ytkt/.emacs.d)      |
@@ -55,7 +54,6 @@
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | supermomonga  | 1942                   | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
 | Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | [リンク](http://edward.oconnor.cx/config/.emacs) |
-| Gnouc         | 651                    | kosh04        |               | [リンク](https://github.com/Gnouc/emacs.d) |
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
 | chenglou      | 479                    | kosh04        |               | [リンク](https://github.com/chenglou/emacs.d) |
 | creack        | 649                    | kosh04        |               | [リンク](https://github.com/creack/dotfiles) |
@@ -76,6 +74,8 @@
 | vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | 111回終了<br>[リンク](https://github.com/vermiculus/dotfiles) |
 | mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
 | 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | 112回終了<br>[リンク](https://github.com/10sr/dotfiles) | 
+| Gnouc         | 651                    | kosh04        |               | 113回終了<br>[リンク](https://github.com/Gnouc/emacs.d) |
+| milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | 114回終了<br>[リンク](https://github.com/milkypostman/dotemacs)|
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
