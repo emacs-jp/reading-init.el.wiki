@@ -13,6 +13,7 @@
 - 読まれたinit.elは順次リストから削除します。
 
 ## リスト
+
 | 誰のinit.el?  | 登録時点の<br>行数(参考値) | リクエスト者  | 備考 | URL                                                              |
 |---------------|------------------------|---------------|------|------------------------------------------------------------------|
 | k-ori         | 125                    | kosh04        |      | [リンク](https://github.com/k-ori/dotfiles)      |
@@ -31,7 +32,6 @@
 | bodil         | 2700                   | kosh04        |      | [リンク](https://github.com/bodil/emacs.d) |
 | yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
 | zk            | 599                    | kosh04        | [clojuredocs](https://github.com/zk/clojuredocs)作者 | [リンク](https://github.com/zk/dotfiles) |
-| hober         | 3350                   | kosh04        | [色々](http://edward.oconnor.cx/elisp/)  | [リンク](http://edward.oconnor.cx/config/.emacs) |
 | expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
 | lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
 | jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
@@ -53,7 +53,6 @@
 | lolosssss     | 3280                   | kosh04        |               | [リンク](https://github.com/lolosssss/.emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | supermomonga  | 1942                   | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
-| Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | [リンク](http://edward.oconnor.cx/config/.emacs) |
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
 | chenglou      | 479                    | kosh04        |               | [リンク](https://github.com/chenglou/emacs.d) |
 | creack        | 649                    | kosh04        |               | [リンク](https://github.com/creack/dotfiles) |
@@ -62,6 +61,17 @@
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
 | lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
 | nex3          | 866                    | kosh04        | [perspective.el](https://github.com/nex3/perspective-el)作者 | [リンク](https://github.com/nex3/dotfiles) |
+| npostavs      | 1010                   | kosh04        |               | [リンク](https://github.com/npostavs/emacs.d) |
+| ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) |
+| ogatomo       | 806                    | kosh04        |               | [リンク](https://github.com/ogatomo/emacs) |
+| ptrv          | 5282 (init.el:2986)    | kosh04        |               | [リンク](https://github.com/ptrv/emacs.d) |
+| specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) |
+| vwood         | 865                    | kosh04        |               | [リンク](https://github.com/vwood/.emacs.d) |
+| wasamasa      | 1863                   | kosh04        | [eyebrowse](https://github.com/wasamasa/eyebrowse)作者 | [リンク](https://github.com/wasamasa/dotemacs) |
+| Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
+| xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
+| tomterl       | 675                    | kosh04        |               | [リンク](https://github.com/tomterl/emacs.d) |
+| aaronbieber   | 3252                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) |
 | glaysher      | 864                    | kosh04        |               | 88回終了<br>[リンク](http://www.elliotglaysher.org/emacs/) |
 | kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | 91回終了<br>[リンク](https://github.com/kskkwn/.emacs.d) |
 | edmistond     | 688                    | kosh04        |               | 第92回読了<br>[リンク](https://github.com/edmistond/.emacs.d) |
@@ -75,7 +85,8 @@
 | mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
 | 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | 112回終了<br>[リンク](https://github.com/10sr/dotfiles) | 
 | Gnouc         | 651                    | kosh04        |               | 113回終了<br>[リンク](https://github.com/Gnouc/emacs.d) |
-| milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | 114回終了<br>[リンク](https://github.com/milkypostman/dotemacs)|
+| milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | 114回終了<br>[リンク](https://github.com/milkypostman/dotemacs) |
+| Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | 115回終了<br>[リンク](http://edward.oconnor.cx/config/.emacs) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
