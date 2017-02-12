@@ -56,10 +56,8 @@
 | hnmx4         | 516                    | kosh04        |               | [リンク](https://github.com/hnmx4/emacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
-| lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
 | npostavs      | 1010                   | kosh04        |               | [リンク](https://github.com/npostavs/emacs.d) |
 | ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) |
-| ogatomo       | 806                    | kosh04        |               | [リンク](https://github.com/ogatomo/emacs) |
 | ptrv          | 5282 (init.el:2986)    | kosh04        |               | [リンク](https://github.com/ptrv/emacs.d) |
 | specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) |
 | vwood         | 865                    | kosh04        |               | [リンク](https://github.com/vwood/.emacs.d) |
@@ -87,6 +85,7 @@
 | Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | 115回終了<br>[リンク](http://edward.oconnor.cx/config/.emacs) |
 | aaronbieber   | 3252                   | kosh04        |               | 116回終了<br>[リンク](https://github.com/aaronbieber/dotfiles) |
 | Wilfred       | 3758 <br>(init.org+user-lisp/) | kosh04    | ag.el作者 | 117回、<br>118回終了<br>[リンク](https://github.com/Wilfred/.emacs.d) |
+| lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
