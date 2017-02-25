@@ -65,26 +65,6 @@
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
 | tomterl       | 675                    | kosh04        |               | [リンク](https://github.com/tomterl/emacs.d) |
-| glaysher      | 864                    | kosh04        |               | 89回終了<br>[リンク](http://www.elliotglaysher.org/emacs/) |
-| kskkwn        | 1459                   | kosh04        | [ブログ記事](http://ksknw.hatenablog.com/entry/2015/02/11/202320) | 91回終了<br>[リンク](https://github.com/kskkwn/.emacs.d) |
-| edmistond     | 688                    | kosh04        |               | 第92回終了<br>[リンク](https://github.com/edmistond/.emacs.d) |
-| creack        | 649                    | kosh04        |               | 第93回終了<br>[リンク](https://github.com/creack/dotfiles) |
-| nex3          | 866                    | kosh04        | [perspective.el](https://github.com/nex3/perspective-el)作者 | [リンク](https://github.com/nex3/dotfiles) |
-| leque         | 313 (init.el)          | kosh04        |               | 第99回終了<br>[リンク](https://github.com/leque/dot.emacs) |
-| spacemacs     | 36017                  | kosh04        |               | 100,<br>101,<br>102回終了<br>[リンク](https://github.com/syl20bnr/spacemacs) |
-| kovrik        | 706                    | kosh04        |               | 103回終了<br>[リンク](https://github.com/kovrik/.emacs.d) |
-| rexim         | 517                    | kosh04        |               | 104回終了<br>[リンク](https://github.com/rexim/dotfiles)     |
-| fnwiya        | 2597                   | kosh04        | [hatena-blog-mode](https://github.com/fnwiya/hatena-blog-mode)作者 | 105回終了<br>[リンク](https://github.com/fnwiya/dotfiles) |
-| ahyatt        | 632                    | kosh04        | [websocket](https://github.com/ahyatt/emacs-websocket)作者 | 107回終了<br>[リンク](https://github.com/ahyatt/emacs-setup) |
-| Ivanmalison   | 2873                   | kosh04        | [multi-line](https://github.com/IvanMalison/multi-line)作者 | 108回、<br>109回終了<br>[リンク](https://github.com/IvanMalison/.emacs.d) |
-| vermiculus    | 1734                   | kosh04        | [sx.el](https://github.com/vermiculus/sx.el)作者 | 111回終了<br>[リンク](https://github.com/vermiculus/dotfiles) |
-| mecab         | 2394                   | kosh04        |               | [リンク](https://github.com/mecab/.emacs.d) |
-| 10sr          | 2740 (emacs.el)        | kosh04        | [term-run](https://github.com/10sr/term-run-el)作者 | 112回終了<br>[リンク](https://github.com/10sr/dotfiles) | 
-| Gnouc         | 651                    | kosh04        |               | 113回終了<br>[リンク](https://github.com/Gnouc/emacs.d) |
-| milkypostman  | 1919                   | kosh04        | [MELPA](https://github.com/milkypostman/melpa)作者    | 114回終了<br>[リンク](https://github.com/milkypostman/dotemacs) |
-| Edward O'Connor | 3350                 | kosh04        | [GitHub](https://github.com/hober) | 115回終了<br>[リンク](http://edward.oconnor.cx/config/.emacs) |
-| aaronbieber   | 3252                   | kosh04        |               | 116回終了<br>[リンク](https://github.com/aaronbieber/dotfiles) |
-| Wilfred       | 3758 <br>(init.org+user-lisp/) | kosh04    | ag.el作者 | 117回、<br>118回終了<br>[リンク](https://github.com/Wilfred/.emacs.d) |
 | lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
