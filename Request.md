@@ -66,6 +66,7 @@
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
 | tomterl       | 675                    | kosh04        |               | [リンク](https://github.com/tomterl/emacs.d) |
 | lujun9972     | 2484                   | kosh04        | [org-eww](https://github.com/lujun9972/org-eww)作者 | [リンク](https://github.com/lujun9972/emacs-init) |
+| ocodo         |                        | pogin503      |               | [リンク](https://github.com/ocodo/.emacs.d) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
