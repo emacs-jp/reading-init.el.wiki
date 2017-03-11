@@ -65,7 +65,6 @@
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
 | tomterl       | 675                    | kosh04        |               | [リンク](https://github.com/tomterl/emacs.d) |
-| ocodo         |                        | pogin503      |               | [リンク](https://github.com/ocodo/.emacs.d) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
