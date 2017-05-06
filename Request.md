@@ -54,14 +54,12 @@
 | hnmx4         | 516                    | kosh04        |               | [リンク](https://github.com/hnmx4/emacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
-| npostavs      | 1010                   | kosh04        |               | [リンク](https://github.com/npostavs/emacs.d) |
 | ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) |
 | ptrv          | 5282 (init.el:2986)    | kosh04        |               | [リンク](https://github.com/ptrv/emacs.d) |
 | specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) |
 | vwood         | 865                    | kosh04        |               | [リンク](https://github.com/vwood/.emacs.d) |
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
-| tomterl       | 675                    | kosh04        |               | [リンク](https://github.com/tomterl/emacs.d) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
