@@ -57,7 +57,6 @@
 | ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) |
 | ptrv          | 5282 (init.el:2986)    | kosh04        |               | [リンク](https://github.com/ptrv/emacs.d) |
 | specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) |
-| vwood         | 865                    | kosh04        |               | [リンク](https://github.com/vwood/.emacs.d) |
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
 | ...           | ...                    | ...           | ...           |...                                                              |
