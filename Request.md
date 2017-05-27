@@ -28,7 +28,6 @@
 | travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
 | alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
-| bodil         | 2700                   | kosh04        |      | [リンク](https://github.com/bodil/emacs.d) |
 | yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
 | zk            | 599                    | kosh04        | [clojuredocs](https://github.com/zk/clojuredocs)作者 | [リンク](https://github.com/zk/dotfiles) |
 | expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
@@ -44,7 +43,6 @@
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
 | noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
-| ytkt          | 260                    | kosh04        |               | [リンク](https://github.com/ytkt/.emacs.d)      |
 | stardiviner   | 33169                  | kosh04        | 571MB         | [リンク](https://github.com/stardiviner/emacs.d) |
 | lolosssss     | 3280                   | kosh04        |               | [リンク](https://github.com/lolosssss/.emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
