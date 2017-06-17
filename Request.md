@@ -27,7 +27,6 @@
 | technomancy   | 3818                   | kosh04        |      | [リンク](https://github.com/technomancy/dotfiles/tree/master/.emacs.d) |
 | travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
 | alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
-| noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
 | yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
 | zk            | 599                    | kosh04        | [clojuredocs](https://github.com/zk/clojuredocs)作者 | [リンク](https://github.com/zk/dotfiles) |
 | expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
@@ -48,7 +47,6 @@
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | supermomonga  | 1942                   | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
-| chenglou      | 479                    | kosh04        |               | [リンク](https://github.com/chenglou/emacs.d) |
 | hnmx4         | 516                    | kosh04        |               | [リンク](https://github.com/hnmx4/emacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
@@ -57,6 +55,8 @@
 | specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) |
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
+| noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
+| chenglou      | 479                    | kosh04        |               | 第137回終了<br>[リンク](https://github.com/chenglou/emacs.d) |
 | ...           | ...                    | ...           | ...           |...                                                              |
 
 ## 参考
