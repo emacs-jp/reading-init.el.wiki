@@ -57,7 +57,32 @@
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
 | chenglou      | 479                    | kosh04        |               | 第137回終了<br>[リンク](https://github.com/chenglou/emacs.d) |
 | lolosssss     | 3280                   | kosh04        |               | 第138回終了<br>[リンク](https://github.com/lolosssss/.emacs.d) |
-| ...           | ...                    | ...           | ...           |...                                                              |
+| Ryan Rix      | 1546 (html)            | kosh04        |               | [リンク](http://doc.rix.si/cce/cce-emacs-core.html) |
+| Sacha Chua    | 9977 (html)            | kosh04        |               | [リンク](http://sachachua.com/dotemacs) |
+| ocmagic       | 666                    | kosh04        |               | [リンク](https://gist.github.com/ocmagic/b7b0be96b8fe4f0e48b2) |
+| AriYu         | 711                    | kosh04        |               | [リンク](https://github.com/AriYu/dotfiles/tree/master/.emacs.d) |
+| DamienCassou  | 1674                   | kosh04        |               | [リンク](https://github.com/DamienCassou/emacs.d) |
+| Fanael        | 603                    | kosh04        | [rainbow-delimiters](https://github.com/Fanael/rainbow-delimiters) 作者 | [リンク](https://github.com/Fanael/init.el) |
+| Fuco1         | 11253                  | kosh04        | [smartparens](https://github.com/Fuco1/smartparens) 作者 | [リンク](https://github.com/Fuco1/.emacs.d) |
+| NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) |
+| aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) |
+| antonj        | 4478                   | kosh04        | [scss-mode](https://github.com/antonj/scss-mode) 作者 | [リンク](https://github.com/antonj/.emacs.d) |
+| aycanirican   | 859                    | kosh04        |               | [リンク](https://github.com/aycanirican/.emacs.d) |
+| biwakonbu     | 1486                   | kosh04        |               | [リンク](https://github.com/biwakonbu/.emacs.d) |
+| caisah        | 1922                   | kosh04        |               | [リンク](https://github.com/caisah/emacs) |
+| cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) |
+| cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) |
+| dakrone       | 11725 (org)            | kosh04        | 設定ファイルとは違うかも | [リンク](https://github.com/dakrone/eos) |
+| danieroux     | 3472                   | kosh04        |               | [リンク](https://github.com/danieroux/emacs) |
+| fujimisakari  | 4784                   | kosh04        |               | [リンク](https://github.com/fujimisakari/.emacs.d) |
+| hlissner      | 17059                  | kosh04        | spacemacs並に巨大 | [リンク](https://github.com/hlissner/.emacs.d) |
+| howardabrams  | 1343                   | kosh04        |               | [リンク](https://github.com/howardabrams/dot-files) |
+| jamcha-aa     | 2172                   | kosh04        |               | [リンク](https://github.com/jamcha-aa/init) |
+| jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) |
+| jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) |
+| junkw         | 5390                   | kosh04        |               | [リンク](https://github.com/junkw/dot.emacs.d) |
+| lynnux        | 1882                   | kosh04        |               | [リンク](https://github.com/lynnux/emacs_d) |
+| ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
 
