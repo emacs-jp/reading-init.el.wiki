@@ -18,7 +18,7 @@ brew install rbenv ruby-build
 ```bash
 sudo apt-get update
 # 必要なパッケージのインストール
-sudo apt-get install -y build-essential git
+sudo apt-get install -y autoconf bison build-essential git libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
 # rbenvのインストール
 git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 # ruby-buildのインストール
