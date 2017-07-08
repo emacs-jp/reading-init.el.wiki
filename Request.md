@@ -82,6 +82,7 @@
 | jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) |
 | junkw         | 5390                   | kosh04        |               | [リンク](https://github.com/junkw/dot.emacs.d) |
 | lynnux        | 1882                   | kosh04        |               | [リンク](https://github.com/lynnux/emacs_d) |
+| CSRaghunandan |                        | pogin503      |               | [リンク](https://github.com/CSRaghunandan/.emacs.d) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
