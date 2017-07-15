@@ -46,7 +46,6 @@
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | supermomonga  | 1942                   | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
-| hnmx4         | 516                    | kosh04        |               | [リンク](https://github.com/hnmx4/emacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
 | ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) |
@@ -54,9 +53,6 @@
 | specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) |
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
-| noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
-| chenglou      | 479                    | kosh04        |               | 第137回終了<br>[リンク](https://github.com/chenglou/emacs.d) |
-| lolosssss     | 3280                   | kosh04        |               | 第138回終了<br>[リンク](https://github.com/lolosssss/.emacs.d) |
 | Ryan Rix      | 1546 (html)            | kosh04        |               | [リンク](http://doc.rix.si/cce/cce-emacs-core.html) |
 | Sacha Chua    | 9977 (html)            | kosh04        |               | [リンク](http://sachachua.com/dotemacs) |
 | ocmagic       | 666                    | kosh04        |               | [リンク](https://gist.github.com/ocmagic/b7b0be96b8fe4f0e48b2) |
@@ -67,7 +63,6 @@
 | NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) |
 | aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) |
 | antonj        | 4478                   | kosh04        | [scss-mode](https://github.com/antonj/scss-mode) 作者 | [リンク](https://github.com/antonj/.emacs.d) |
-| aycanirican   | 859                    | kosh04        |               | [リンク](https://github.com/aycanirican/.emacs.d) |
 | biwakonbu     | 1486                   | kosh04        |               | [リンク](https://github.com/biwakonbu/.emacs.d) |
 | caisah        | 1922                   | kosh04        |               | [リンク](https://github.com/caisah/emacs) |
 | cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) |
@@ -83,6 +78,11 @@
 | junkw         | 5390                   | kosh04        |               | [リンク](https://github.com/junkw/dot.emacs.d) |
 | lynnux        | 1882                   | kosh04        |               | [リンク](https://github.com/lynnux/emacs_d) |
 | CSRaghunandan |                        | pogin503      |               | [リンク](https://github.com/CSRaghunandan/.emacs.d) |
+| noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
+| chenglou      | 479                    | kosh04        |               | 第137回終了<br>[リンク](https://github.com/chenglou/emacs.d) |
+| lolosssss     | 3280                   | kosh04        |               | 第138回終了<br>[リンク](https://github.com/lolosssss/.emacs.d) |
+| hnmx4         | 516                    | kosh04        |               | 第140回終了<br>[リンク](https://github.com/hnmx4/emacs) |
+| aycanirican   | 859                    | kosh04        |               | 第141回終了<br>[リンク](https://github.com/aycanirican/.emacs.d) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
