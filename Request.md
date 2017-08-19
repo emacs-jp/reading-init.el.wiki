@@ -57,12 +57,10 @@
 | ocmagic       | 666                    | kosh04        |               | [リンク](https://gist.github.com/ocmagic/b7b0be96b8fe4f0e48b2) |
 | AriYu         | 711                    | kosh04        |               | [リンク](https://github.com/AriYu/dotfiles/tree/master/.emacs.d) |
 | DamienCassou  | 1674                   | kosh04        |               | [リンク](https://github.com/DamienCassou/emacs.d) |
-| Fanael        | 603                    | kosh04        | [rainbow-delimiters](https://github.com/Fanael/rainbow-delimiters) 作者 | [リンク](https://github.com/Fanael/init.el) |
 | Fuco1         | 11253                  | kosh04        | [smartparens](https://github.com/Fuco1/smartparens) 作者 | [リンク](https://github.com/Fuco1/.emacs.d) |
 | NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) |
 | aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) |
 | antonj        | 4478                   | kosh04        | [scss-mode](https://github.com/antonj/scss-mode) 作者 | [リンク](https://github.com/antonj/.emacs.d) |
-| biwakonbu     | 1486                   | kosh04        |               | [リンク](https://github.com/biwakonbu/.emacs.d) |
 | caisah        | 1922                   | kosh04        |               | [リンク](https://github.com/caisah/emacs) |
 | cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) |
 | cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) |
@@ -75,13 +73,15 @@
 | jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) |
 | jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) |
 | junkw         | 5390                   | kosh04        |               | [リンク](https://github.com/junkw/dot.emacs.d) |
-| lynnux        | 1882                   | kosh04        |               | [リンク](https://github.com/lynnux/emacs_d) |
 | CSRaghunandan |                        | pogin503      |               | [リンク](https://github.com/CSRaghunandan/.emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
 | chenglou      | 479                    | kosh04        |               | 第137回終了<br>[リンク](https://github.com/chenglou/emacs.d) |
 | lolosssss     | 3280                   | kosh04        |               | 第138回終了<br>[リンク](https://github.com/lolosssss/.emacs.d) |
 | hnmx4         | 516                    | kosh04        |               | 第140回終了<br>[リンク](https://github.com/hnmx4/emacs) |
 | aycanirican   | 859                    | kosh04        |               | 第141回終了<br>[リンク](https://github.com/aycanirican/.emacs.d) |
+| biwakonbu     | 1486                   | kosh04        |               | 第142回終了[リンク](https://github.com/biwakonbu/.emacs.d) |
+| Fanael        | 603                    | kosh04        | 第143回終了<br>[rainbow-delimiters](https://github.com/Fanael/rainbow-delimiters) 作者 | [リンク](https://github.com/Fanael/init.el) |
+| lynnux        | 1882                   | kosh04        |               | 第144回終了<br>[リンク](https://github.com/lynnux/emacs_d) |
 | supermomonga  | 1942                   | pogin503        |               | 第145,146回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
 | ...           | ...                    | ...           | ...           | ... |
 
