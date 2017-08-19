@@ -44,7 +44,6 @@
 | noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
 | stardiviner   | 33169                  | kosh04        | 571MB         | [リンク](https://github.com/stardiviner/emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
-| supermomonga  | 1942                   | pogin503        |               | [リンク](https://github.com/supermomonga/dot-emacs) |
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
@@ -83,6 +82,7 @@
 | lolosssss     | 3280                   | kosh04        |               | 第138回終了<br>[リンク](https://github.com/lolosssss/.emacs.d) |
 | hnmx4         | 516                    | kosh04        |               | 第140回終了<br>[リンク](https://github.com/hnmx4/emacs) |
 | aycanirican   | 859                    | kosh04        |               | 第141回終了<br>[リンク](https://github.com/aycanirican/.emacs.d) |
+| supermomonga  | 1942                   | pogin503        |               | 第144,145回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
