@@ -82,7 +82,7 @@
 | lolosssss     | 3280                   | kosh04        |               | 第138回終了<br>[リンク](https://github.com/lolosssss/.emacs.d) |
 | hnmx4         | 516                    | kosh04        |               | 第140回終了<br>[リンク](https://github.com/hnmx4/emacs) |
 | aycanirican   | 859                    | kosh04        |               | 第141回終了<br>[リンク](https://github.com/aycanirican/.emacs.d) |
-| supermomonga  | 1942                   | pogin503        |               | 第144,145回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
+| supermomonga  | 1942                   | pogin503        |               | 第145,146回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
