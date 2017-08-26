@@ -56,7 +56,6 @@
 | Sacha Chua    | 9977 (html)            | kosh04        |               | [リンク](http://sachachua.com/dotemacs) |
 | ocmagic       | 666                    | kosh04        |               | [リンク](https://gist.github.com/ocmagic/b7b0be96b8fe4f0e48b2) |
 | AriYu         | 711                    | kosh04        |               | [リンク](https://github.com/AriYu/dotfiles/tree/master/.emacs.d) |
-| DamienCassou  | 1674                   | kosh04        |               | [リンク](https://github.com/DamienCassou/emacs.d) |
 | Fuco1         | 11253                  | kosh04        | [smartparens](https://github.com/Fuco1/smartparens) 作者 | [リンク](https://github.com/Fuco1/.emacs.d) |
 | NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) |
 | aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) |
@@ -83,6 +82,7 @@
 | lynnux        | 1882                   | kosh04        |               | 第144回終了<br>[リンク](https://github.com/lynnux/emacs_d) |
 | supermomonga  | 1942                   | pogin503        |               | 第145,146回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
 | caisah        | 1922                   | kosh04        |               | 第147回終了<br>[リンク](https://github.com/caisah/emacs) |
+| DamienCassou  | 1674                   | kosh04        |               | 第148回終了[リンク](https://github.com/DamienCassou/emacs.d) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
