@@ -79,7 +79,7 @@
 | hnmx4         | 516                    | kosh04        |               | 第140回終了<br>[リンク](https://github.com/hnmx4/emacs) |
 | aycanirican   | 859                    | kosh04        |               | 第141回終了<br>[リンク](https://github.com/aycanirican/.emacs.d) |
 | biwakonbu     | 1486                   | kosh04        |               | 第142回終了[リンク](https://github.com/biwakonbu/.emacs.d) |
-| Fanael        | 603                    | kosh04        | 第143回終了<br>[rainbow-delimiters](https://github.com/Fanael/rainbow-delimiters) 作者 | [リンク](https://github.com/Fanael/init.el) |
+| Fanael        | 603                    | kosh04        | [rainbow-delimiters](https://github.com/Fanael/rainbow-delimiters) 作者 | 第143回終了<br>[リンク](https://github.com/Fanael/init.el) |
 | lynnux        | 1882                   | kosh04        |               | 第144回終了<br>[リンク](https://github.com/lynnux/emacs_d) |
 | supermomonga  | 1942                   | pogin503        |               | 第145,146回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
 | caisah        | 1922                   | kosh04        |               | 第147回終了<br>[リンク](https://github.com/caisah/emacs) |
