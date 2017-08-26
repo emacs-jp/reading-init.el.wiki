@@ -61,7 +61,6 @@
 | NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) |
 | aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) |
 | antonj        | 4478                   | kosh04        | [scss-mode](https://github.com/antonj/scss-mode) 作者 | [リンク](https://github.com/antonj/.emacs.d) |
-| caisah        | 1922                   | kosh04        |               | [リンク](https://github.com/caisah/emacs) |
 | cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) |
 | cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) |
 | dakrone       | 11725 (org)            | kosh04        | 設定ファイルとは違うかも | [リンク](https://github.com/dakrone/eos) |
@@ -83,6 +82,7 @@
 | Fanael        | 603                    | kosh04        | 第143回終了<br>[rainbow-delimiters](https://github.com/Fanael/rainbow-delimiters) 作者 | [リンク](https://github.com/Fanael/init.el) |
 | lynnux        | 1882                   | kosh04        |               | 第144回終了<br>[リンク](https://github.com/lynnux/emacs_d) |
 | supermomonga  | 1942                   | pogin503        |               | 第145,146回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
+| caisah        | 1922                   | kosh04        |               | 第147回終了<br>[リンク](https://github.com/caisah/emacs) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
