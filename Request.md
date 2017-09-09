@@ -50,7 +50,6 @@
 | ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) |
 | ptrv          | 5282 (init.el:2986)    | kosh04        |               | [リンク](https://github.com/ptrv/emacs.d) |
 | specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) |
-| Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) |
 | xuchunyang    | 5632 (init.el:2722)    | kosh04        |               | [リンク](https://github.com/xuchunyang/emacs.d) |
 | Ryan Rix      | 1546 (html)            | kosh04        |               | [リンク](http://doc.rix.si/cce/cce-emacs-core.html) |
 | Sacha Chua    | 9977 (html)            | kosh04        |               | [リンク](http://sachachua.com/dotemacs) |
@@ -83,6 +82,7 @@
 | supermomonga  | 1942                   | pogin503        |               | 第145,146回終了<br>[リンク](https://github.com/supermomonga/dot-emacs) |
 | caisah        | 1922                   | kosh04        |               | 第147回終了<br>[リンク](https://github.com/caisah/emacs) |
 | DamienCassou  | 1674                   | kosh04        |               | 第148回終了[リンク](https://github.com/DamienCassou/emacs.d) |
+| Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | 第149回終了<br>[リンク](https://github.com/Sarcasm/.emacs.d) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
