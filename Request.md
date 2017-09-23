@@ -44,7 +44,6 @@
 | noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
 | stardiviner   | 33169                  | kosh04        | 571MB         | [リンク](https://github.com/stardiviner/emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
-| abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) |
 | ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) |
@@ -83,6 +82,7 @@
 | caisah        | 1922                   | kosh04        |               | 第147回終了<br>[リンク](https://github.com/caisah/emacs) |
 | DamienCassou  | 1674                   | kosh04        |               | 第148回終了[リンク](https://github.com/DamienCassou/emacs.d) |
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | 第149回終了<br>[リンク](https://github.com/Sarcasm/.emacs.d) |
+| abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | 第150回終了<br>[リンク](https://github.com/abo-abo/oremacs) |
 | ...           | ...                    | ...           | ...           | ... |
 
 ## 参考
