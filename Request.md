@@ -64,7 +64,6 @@
 | danieroux     | 3472                   | kosh04        |               | [リンク](https://github.com/danieroux/emacs) |
 | fujimisakari  | 4784                   | kosh04        |               | [リンク](https://github.com/fujimisakari/.emacs.d) |
 | hlissner      | 17059                  | kosh04        | spacemacs並に巨大 | [リンク](https://github.com/hlissner/.emacs.d) |
-| howardabrams  | 1343                   | kosh04        |               | [リンク](https://github.com/howardabrams/dot-files) |
 | jamcha-aa     | 2172                   | kosh04        |               | [リンク](https://github.com/jamcha-aa/init) |
 | jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) |
 | jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) |
