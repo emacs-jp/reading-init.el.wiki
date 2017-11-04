@@ -64,24 +64,24 @@ type rbenv
 
 ## rbenvでRubyをインストール
 
-現在init.el読書会のページはruby 2.2.0で動いているので、2.2.0をインストールします。
+現在init.el読書会のページはruby 2.2.7で動いているので、2.2.7をインストールします。
 
 ```
 # インストールできるRubyのバージョンを確認する
 rbenv install -l
 
-# ruby 2.2.0をインストールする
-rbenv install 2.2.0
+# ruby 2.2.7をインストールする
+rbenv install 2.2.7
 
 # 環境全体での Ruby バージョンを指定する
-rbenv global 2.2.0
+rbenv global 2.2.7
 
 # インストールしたrubyや、gem等のコマンドを使えるようにする
 rbenv rehash
 
 # 現在セットされているrubyのバージョンの確認
 rbenv version
-#=> 2.2.0 (set by /Users/usename/.rbenv/version)
+#=> 2.2.7 (set by /Users/usename/.rbenv/version)
 ```
 
 これでRubyのインストールは完了です。
@@ -97,7 +97,7 @@ git clone https://github.com/emacs-jp/reading-init.el.git
 次に、init.el読書会のページを動かすには`bundler`がないと始まらないため、`bundler`をインストールします。
 
 ```
-gem i bundler
+gem install bundler
 ```
 
 インストールできたら、`bundle install`で必要なgemをインストールします。
