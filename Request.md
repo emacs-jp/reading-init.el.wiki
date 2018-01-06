@@ -36,7 +36,6 @@
 | AndreaCrotti  | 3123                   | kosh04        |      | [リンク](https://github.com/AndreaCrotti/Emacs-configuration) |
 | mikio         | 3317                   | kosh04        |      | [リンク](https://github.com/mikio/.emacs.d) |
 | quantumman    | 3556                   | kosh04        |               | [リンク](https://github.com/quantumman/emacs.d) |
-| tanakh        | 139                    | kosh04        |               | [リンク](https://github.com/tanakh/.emacs.d) |
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
@@ -66,7 +65,6 @@
 | jamcha-aa     | 2172                   | kosh04        |               | [リンク](https://github.com/jamcha-aa/init) |
 | jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) |
 | jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) |
-| junkw         | 5390                   | kosh04        |               | [リンク](https://github.com/junkw/dot.emacs.d) |
 | CSRaghunandan |                        | pogin503      |               | [リンク](https://github.com/CSRaghunandan/.emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
 | chenglou      | 479                    | kosh04        |               | 第137回終了<br>[リンク](https://github.com/chenglou/emacs.d) |
