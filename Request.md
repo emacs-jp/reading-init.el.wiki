@@ -33,7 +33,6 @@
 | lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
 | jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
 | magnars       | 2710 (init.el+settings/) | kosh04      | [dash.el](https://github.com/magnars/dash.el)作者 | [リンク](https://github.com/magnars/.emacs.d) |
-| AndreaCrotti  | 3123                   | kosh04        |      | [リンク](https://github.com/AndreaCrotti/Emacs-configuration) |
 | mikio         | 3317                   | kosh04        |      | [リンク](https://github.com/mikio/.emacs.d) |
 | quantumman    | 3556                   | kosh04        |               | [リンク](https://github.com/quantumman/emacs.d) |
 | weavejester   | 628                    | kosh04        |               | [リンク](https://github.com/weavejester/dotfiles) |
