@@ -58,7 +58,6 @@
 | cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) |
 | cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) |
 | dakrone       | 11725 (org)            | kosh04        | 設定ファイルとは違うかも | [リンク](https://github.com/dakrone/eos) |
-| danieroux     | 3472                   | kosh04        |               | [リンク](https://github.com/danieroux/emacs) |
 | fujimisakari  | 4784                   | kosh04        |               | [リンク](https://github.com/fujimisakari/.emacs.d) |
 | hlissner      | 17059                  | kosh04        | spacemacs並に巨大 | [リンク](https://github.com/hlissner/.emacs.d) |
 | jamcha-aa     | 2172                   | kosh04        |               | [リンク](https://github.com/jamcha-aa/init) |
