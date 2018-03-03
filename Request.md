@@ -53,7 +53,6 @@
 | Fuco1         | 11253                  | kosh04        | [smartparens](https://github.com/Fuco1/smartparens) 作者 | [リンク](https://github.com/Fuco1/.emacs.d) |
 | NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) |
 | aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) |
-| antonj        | 4478                   | kosh04        | [scss-mode](https://github.com/antonj/scss-mode) 作者 | [リンク](https://github.com/antonj/.emacs.d) |
 | cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) |
 | cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) |
 | dakrone       | 11725 (org)            | kosh04        | 設定ファイルとは違うかも | [リンク](https://github.com/dakrone/eos) |
