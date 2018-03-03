@@ -28,7 +28,6 @@
 | travisjeffery | 5141                   | kosh04        |      | [リンク](https://github.com/travisjeffery/.emacs.d) |
 | alezost       | 5123                   | kosh04        | [alect-themes](https://github.com/alezost/alect-themes)作者  | [リンク](https://github.com/alezost/emacs-config)   |
 | yuutayamada   | 12596                  | kosh04        |      | [リンク](https://github.com/yuutayamada/emacs.d) |
-| expez         | 5024                   | kosh04        | [evil-smartparens.el](https://github.com/expez/evil-smartparens)作者  | [リンク](https://github.com/expez/.emacs.d) |
 | lunaryorn     | 4148                   | kosh04        | [pkg-info.el](https://github.com/lunaryorn/pkg-info.el)作者 | [リンク](https://github.com/lunaryorn/.emacs.d) |
 | jupl          | 1149                   | kosh04        |      | [リンク](https://github.com/jupl/.emacs.d) |
 | magnars       | 2710 (init.el+settings/) | kosh04      | [dash.el](https://github.com/magnars/dash.el)作者 | [リンク](https://github.com/magnars/.emacs.d) |
