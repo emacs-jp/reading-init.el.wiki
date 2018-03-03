@@ -57,7 +57,6 @@
 | cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) |
 | dakrone       | 11725 (org)            | kosh04        | 設定ファイルとは違うかも | [リンク](https://github.com/dakrone/eos) |
 | hlissner      | 17059                  | kosh04        | spacemacs並に巨大 | [リンク](https://github.com/hlissner/.emacs.d) |
-| jamcha-aa     | 2172                   | kosh04        |               | [リンク](https://github.com/jamcha-aa/init) |
 | jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) |
 | jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
