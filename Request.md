@@ -37,7 +37,6 @@
 | kuanyui       | 4094                   | kosh04        | [moe-theme](https://github.com/kuanyui/moe-theme.el)作者 | [リンク](https://github.com/kuanyui/.emacs.d) |
 | kawabata      | 11879                  | kosh04        | [wolfram-mode](https://github.com/kawabata/wolfram-mode)作者 | [リンク](https://github.com/kawabata/dotfiles) |
 | mohayonao     | 28                     | kosh04        |               | [リンク](https://github.com/mohayonao/dotfiles) |
-| noqisofon     | 2537                   | kosh04        |               | [リンク](https://github.com/noqisofon/.emacs.d) |
 | stardiviner   | 33169                  | kosh04        | 571MB         | [リンク](https://github.com/stardiviner/emacs.d) |
 | snj14         | 2362                   | kosh04        | [ndmacro.el](https://github.com/snj14/ndmacro.el)作者 | [リンク](https://github.com/snj14/dotfiles) |
 | jixiuf        | 13350                  | kosh04        | [helm-etags-plus](https://github.com/jixiuf/helm-etags-plus)作者 | [リンク](https://github.com/jixiuf/emacs_conf) |
