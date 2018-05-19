@@ -54,6 +54,28 @@
 | hlissner      | 17059                  | kosh04        | spacemacs並に巨大 | [リンク](https://github.com/hlissner/.emacs.d) |
 | jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) |
 | jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) |
+| NicolasPetton | 5610                   | kosh04        | seq.el作者     | [リンク](https://github.com/NicolasPetton/emacs.d) |
+| VolterMiao    | 822                    | kosh04        |               | [リンク](https://github.com/VolterMiao/.emacs.d) |
+| aborn         | 4525                   | kosh04        | もしくは[.spacemacs.d](https://github.com/aborn/.spacemacs.d) | [リンク](https://github.com/aborn/emacs.d) |
+| alexott       | 3827                   | kosh04        |               | [リンク](https://github.com/alexott/emacs-configs) |
+| alezost       | 11680                  | kosh04        |               | [リンク](https://github.com/alezost/emacs-config) |
+| anildigital   | 1200                   | kosh04        |               | [リンク](https://github.com/anildigital/emacs) |
+| coldnew       | 3628                   | kosh04        |               | [リンク](https://github.com/coldnew/coldnew-emacs) |
+| cute-jumper   | 6838                   | kosh04        | parsec.el作者  | [リンク](https://github.com/cute-jumper/.emacs.d) |
+| dgutov        | 1648                   | kosh04        | diff-hl作者    | [リンク](https://github.com/dgutov/dot-emacs) |
+| femtogram     | 473                    | kosh04        |               | [リンク](https://github.com/femtogram/emacs-config) |
+| hinrik        | 934                    | kosh04        | perl6-mode作者 | [リンク](https://github.com/hinrik/dotfiles) |
+| id774         | 1911                   | kosh04        |               | [リンク](https://github.com/id774/dot_emacs) |
+| kodx          | 1245                   | kosh04        |               | [リンク](https://github.com/kodx/emacs.d) |
+| kpurdon       | 318                    | kosh04        |               | [リンク](https://github.com/kpurdon/.emacs.d) |
+| kyanny        | 900                    | kosh04        |               | [リンク](https://github.com/kyanny/dotfiles) |
+| manuel-uberti | 4256                   | kosh04        |               | [リンク](https://github.com/manuel-uberti/.emacs.d) |
+| marcowahl     | 7438                   | kosh04        |               | [リンク](https://github.com/marcowahl/.emacs.d) |
+| mbriggs       | 3023                   | kosh04        |               | [リンク](https://github.com/mbriggs/.emacs.d) |
+| mtanda        | 5137                   | kosh04        |               | [リンク](https://github.com/mtanda/settings/tree/master/dotfiles/emacs) |
+| nekonenene    | 1950                   | kosh04        |               | [リンク](https://github.com/nekonenene/EmacsSet) |
+| oppenlander   | 1079                   | kosh04        | [dotfiles](https://github.com/oppenlander/dotfiles)の方が最新？ | [リンク](https://github.com/oppenlander/.emacs.d) |
+| pkkm          | 3706                   | kosh04        |               | [リンク](https://github.com/pkkm/.emacs.d) |
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | 第137回終了<br>[リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) |
 | chenglou      | 479                    | kosh04        |               | 第137回終了<br>[リンク](https://github.com/chenglou/emacs.d) |
 | lolosssss     | 3280                   | kosh04        |               | 第138回終了<br>[リンク](https://github.com/lolosssss/.emacs.d) |
