@@ -69,7 +69,6 @@
 | kyanny        | 900                    | kosh04        |               | [リンク](https://github.com/kyanny/dotfiles) |
 | manuel-uberti | 4256                   | kosh04        |               | [リンク](https://github.com/manuel-uberti/.emacs.d) |
 | marcowahl     | 7438                   | kosh04        |               | [リンク](https://github.com/marcowahl/.emacs.d) |
-| mbriggs       | 3023                   | kosh04        |               | [リンク](https://github.com/mbriggs/.emacs.d) |
 | mtanda        | 5137                   | kosh04        |               | [リンク](https://github.com/mtanda/settings/tree/master/dotfiles/emacs) |
 | nekonenene    | 1950                   | kosh04        |               | [リンク](https://github.com/nekonenene/EmacsSet) |
 | oppenlander   | 1079                   | kosh04        | [dotfiles](https://github.com/oppenlander/dotfiles)の方が最新？ | [リンク](https://github.com/oppenlander/.emacs.d) |
