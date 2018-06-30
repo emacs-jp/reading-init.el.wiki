@@ -61,7 +61,6 @@
 | alezost       | 11680                  | kosh04        |               | [リンク](https://github.com/alezost/emacs-config) |
 | anildigital   | 1200                   | kosh04        |               | [リンク](https://github.com/anildigital/emacs) |
 | coldnew       | 3628                   | kosh04        |               | [リンク](https://github.com/coldnew/coldnew-emacs) |
-| cute-jumper   | 6838                   | kosh04        | parsec.el作者  | [リンク](https://github.com/cute-jumper/.emacs.d) |
 | femtogram     | 473                    | kosh04        |               | [リンク](https://github.com/femtogram/emacs-config) |
 | hinrik        | 934                    | kosh04        | perl6-mode作者 | [リンク](https://github.com/hinrik/dotfiles) |
 | id774         | 1911                   | kosh04        |               | [リンク](https://github.com/id774/dot_emacs) |
