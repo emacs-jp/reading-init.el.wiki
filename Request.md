@@ -40,19 +40,16 @@
 | kozo2         | 543                    | kosh04        | [bundle.el](https://github.com/kozo2/emacs-bundle)作者 | [リンク](https://github.com/kozo2/conf) ||
 | ocodo         | 3680                   | kosh04        | 350MB         | [リンク](https://github.com/ocodo/.emacs.d) ||
 | specialunderwear | 134                 | kosh04        |               | [リンク](https://github.com/specialunderwear/.emacs.d) ||
-| Ryan Rix      | 1546 (html)            | kosh04        |               | [リンク](http://doc.rix.si/cce/cce-emacs-core.html) ||
 | Sacha Chua    | 9977 (html)            | kosh04        |               | [リンク](http://sachachua.com/dotemacs) ||
 | ocmagic       | 666                    | kosh04        |               | [リンク](https://gist.github.com/ocmagic/b7b0be96b8fe4f0e48b2) ||
 | Fuco1         | 11253                  | kosh04        | [smartparens](https://github.com/Fuco1/smartparens) 作者 | [リンク](https://github.com/Fuco1/.emacs.d) ||
 | NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) ||
-| aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) ||
 | cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) ||
 | cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) ||
 | dakrone       | 11725 (org)            | kosh04        | 設定ファイルとは違うかも | [リンク](https://github.com/dakrone/eos) ||
 | hlissner      | 17059                  | kosh04        | spacemacs並に巨大 | [リンク](https://github.com/hlissner/.emacs.d) ||
 | jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) ||
 | jiri          | 464                    | kosh04        |               | [リンク](https://github.com/jiri/emacs.d) ||
-| NicolasPetton | 5610                   | kosh04        | seq.el作者     | [リンク](https://github.com/NicolasPetton/emacs.d) ||
 | VolterMiao    | 822                    | kosh04        |               | [リンク](https://github.com/VolterMiao/.emacs.d) ||
 | alexott       | 3827                   | kosh04        |               | [リンク](https://github.com/alexott/emacs-configs) ||
 | alezost       | 11680                  | kosh04        |               | [リンク](https://github.com/alezost/emacs-config) ||
@@ -75,6 +72,7 @@
 | DamienCassou  | 1674                   | kosh04        |               | [リンク](https://github.com/DamienCassou/emacs.d) | 第148回終了 |
 | Sarcasm       | 3421                   | kosh04        | [irony-mode](https://github.com/Sarcasm/irony-mode)作者 | [リンク](https://github.com/Sarcasm/.emacs.d) | 第149回終了 |
 | abo-abo       | 5182                   | kosh04        | [hydra](https://github.com/abo-abo/hydra)作者 | [リンク](https://github.com/abo-abo/oremacs) | 第150回終了 |
+| Ryan Rix      | 1546 (html)            | kosh04        |               | [リンク](http://doc.rix.si/cce/cce-emacs-core.html) | #157,#158,#159 |
 | kaz-yos       | 5073                   | kosh04        | [eval-in-repl](https://github.com/kaz-yos/eval-in-repl)作者  | [リンク](https://github.com/kaz-yos/emacs) | [#182](http://lingr.com/room/emacs/archives/2018/05/05#message-24581766),[#183](http://lingr.com/room/emacs/archives/2018/05/12#message-24585984) |
 | dgutov        |                        |               |               | [リンク](https://github.com/dgutov/dot-emacs) | [#184](http://lingr.com/room/emacs/archives/2018/05/26#message-24595184) |
 | anildigital   | 1200                   | kosh04        |               | [リンク](https://github.com/anildigital/emacs) | [#185](http://lingr.com/room/emacs/archives/2018/06/02#message-24598567) |
@@ -91,6 +89,8 @@
 | brandon-rhodes |||| [リンク](https://github.com/brandon-rhodes/dot-emacs) | [#201](http://lingr.com/room/emacs/archives/2018/09/29#message-24705572) |
 | marcowahl     | 7438                   | kosh04        |               | [リンク](https://github.com/marcowahl/.emacs.d) | [#202](http://lingr.com/room/emacs/archives/2018/10/13#message-24711136),[#203](http://lingr.com/room/emacs/archives/2018/10/20#message-24715326),[#204](http://lingr.com/room/emacs/archives/2018/10/27#message-24718588) |
 | Henry         |                        |               |               | [リンク](https://github.com/Henry/dot-emacs) | [#205](http://lingr.com/room/emacs/archives/2018/11/03#message-24721654),[#206](http://lingr.com/room/emacs/archives/2018/11/10#message-24723641) |
+| NicolasPetton | 5610                   | kosh04        | seq.el作者     | [リンク](https://github.com/NicolasPetton/emacs.d) | #207 |
+| aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) | #208 |
 | ...           | ...                    | ...           | ...           | ... | ... |
 
 ## 参考
