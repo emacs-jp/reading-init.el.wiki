@@ -57,6 +57,7 @@
 | kpurdon       | 318                    | kosh04        |               | [リンク](https://github.com/kpurdon/.emacs.d) ||
 | kyanny        | 900                    | kosh04        |               | [リンク](https://github.com/kyanny/dotfiles) ||
 | mtanda        | 5137                   | kosh04        |               | [リンク](https://github.com/mtanda/settings/tree/master/dotfiles/emacs) ||
+| chrisbarrett  |                        | pogin503      |               | [リンク](https://github.com/chrisbarrett/.emacs.d) ||
 | oppenlander   | 1079                   | kosh04        | [dotfiles](https://github.com/oppenlander/dotfiles)の方が最新？ | [リンク](https://github.com/oppenlander/.emacs.d) ||
 | noahfrederick | 2783 (emacs.org)       | kosh04        | org,evil使い | [リンク](https://github.com/noahfrederick/dots/tree/master/emacs.d) | 第137回終了 |
 | chenglou      | 479                    | kosh04        |               | [リンク](https://github.com/chenglou/emacs.d) | 第137回終了 |
