@@ -45,7 +45,6 @@
 | Fuco1         | 11253                  | kosh04        | [smartparens](https://github.com/Fuco1/smartparens) 作者 | [リンク](https://github.com/Fuco1/.emacs.d) ||
 | NomadBlacky   | 329                    | kosh04        |               | [リンク](https://github.com/NomadBlacky/.emacs.d) ||
 | cmcmahan      | 3121                   | kosh04        |               | [リンク](https://github.com/cmcmahan/elisp) ||
-| cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) ||
 | dakrone       | 11725 (org)            | kosh04        | 設定ファイルとは違うかも | [リンク](https://github.com/dakrone/eos) ||
 | hlissner      | 17059                  | kosh04        | spacemacs並に巨大 | [リンク](https://github.com/hlissner/.emacs.d) ||
 | jdenen        | 489                    | kosh04        | [mastodon.el](https://github.com/jdenen/mastodon.el) 作者 | [リンク](https://github.com/jdenen/.emacs.d) ||
@@ -91,6 +90,7 @@
 | Henry         |                        |               |               | [リンク](https://github.com/Henry/dot-emacs) | [#205](http://lingr.com/room/emacs/archives/2018/11/03#message-24721654),[#206](http://lingr.com/room/emacs/archives/2018/11/10#message-24723641) |
 | NicolasPetton | 5610                   | kosh04        | seq.el作者     | [リンク](https://github.com/NicolasPetton/emacs.d) | #207 |
 | aaronbieber   | 3739                   | kosh04        |               | [リンク](https://github.com/aaronbieber/dotfiles) | #208 |
+| cofi          | 5107                   | kosh04        | [evil-leader](https://github.com/cofi/evil-leader) 作者 | [リンク](https://github.com/cofi/dotfiles) | [#210](http://lingr.com/room/emacs/archives/2018/12/15#message-24738741),[#211](http://lingr.com/room/emacs/archives/2018/12/22#message-24741200) |
 | ...           | ...                    | ...           | ...           | ... | ... |
 
 ## 参考
